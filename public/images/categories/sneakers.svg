@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img" aria-label="Sneakers placeholder category tile">
+  <rect width="600" height="800" fill="#121212"/>
+  <text x="40" y="60" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="3" fill="#FFFFFF" opacity="0.7">APEX SHOES</text>
+  <path d="M100 500 C115 465 150 440 195 425 C235 400 255 340 290 318 C310 306 340 314 365 338 C395 366 430 396 480 411 C520 422 542 446 538 478 C536 498 520 511 495 511 L125 511 C108 511 98 507 100 500 Z" fill="#FFFFFF" opacity="0.14" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M100 508 C100 496 112 488 130 488 L520 488 C534 488 542 496 540 512 C538 526 522 534 498 534 L122 534 C106 534 98 526 100 508 Z" fill="#FFFFFF" opacity="0.55"/>
+  <text x="40" y="690" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700" letter-spacing="2" fill="#FFFFFF">SNEAKERS</text>
+  <text x="40" y="730" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2" fill="#FFFFFF" opacity="0.65">PLACEHOLDER CATEGORY TILE</text>
+</svg>

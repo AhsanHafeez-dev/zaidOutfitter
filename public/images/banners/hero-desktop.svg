@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="720" viewBox="0 0 1680 720" role="img" aria-label="BUILT TO MOVE — placeholder campaign artwork">
+  <rect width="1680" height="720" fill="#FFFFFF"/>
+  <g opacity="0.08" stroke="#FFFFFF" stroke-width="2"><path d="M0 0L1680 720M1680 0L0 720"/></g>
+  <circle cx="1310" cy="360" r="230" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.25"/>
+  <circle cx="1310" cy="360" r="158" fill="#FFFFFF" opacity="0.08"/>
+  <text x="101" y="302" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700" letter-spacing="4" fill="#FFFFFF">BUILT TO MOVE</text>
+  <text x="101" y="396" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="3" fill="#B8B8B8">APEX SHOES · NEW SEASON FOOTWEAR · PLACEHOLDER CAMPAIGN</text>
+  <text x="101" y="648" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="2" fill="#B8B8B8">APEX SHOES · PLACEHOLDER CAMPAIGN ART</text>
+</svg>

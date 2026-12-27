@@ -1,0 +1,229 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #ffffff;
+  --color-surface: #f3f3f3;
+  --color-text: #121212;
+  --color-text-muted: #606060;
+  --color-border: #e5e5e5;
+  --color-primary: #121212;
+  --color-on-primary: #ffffff;
+  --color-sale: #d0021b;
+  --color-success: #1e7b45;
+  --color-overlay: rgba(0, 0, 0, 0.45);
+
+  --font-sans: var(--font-inter), "Inter", "Neue Haas Grotesk Display Pro", "Helvetica Neue", Arial, sans-serif;
+
+  --fs-11: 0.6875rem;
+  --fs-12: 0.75rem;
+  --fs-13: 0.8125rem;
+  --fs-14: 0.875rem;
+  --fs-16: 1rem;
+  --fs-20: 1.25rem;
+  --fs-28: 1.75rem;
+  --fs-40: 2.5rem;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --radius: 0;
+  --border: 1px solid var(--color-border);
+  --shadow-overlay: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-base: 250ms;
+
+  --z-header: 100;
+  --z-overlay: 200;
+  --z-drawer: 210;
+  --z-toast: 300;
+  --container: 1600px;
+  --gutter: 12px;
+  --header-height: 56px;
+}
+@media (min-width: 990px) {
+  :root {
+    --gutter: 32px;
+    --header-height: 64px;
+  }
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-text);
+    background: var(--color-bg);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+  body {
+    font-size: var(--fs-14);
+    line-height: 1.5;
+    color: var(--color-text);
+    background: var(--color-bg);
+  }
+  h1, h2, h3, h4 {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    line-height: 1.15;
+    color: var(--color-text);
+  }
+  *:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+  button, a, input, select, textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+  img, svg { display: block; }
+}
+
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: var(--container);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+  .heading-hero {
+    font-size: var(--fs-28);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    line-height: 1.15;
+  }
+  .heading-section {
+    font-size: var(--fs-20);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    line-height: 1.15;
+  }
+  .eyebrow {
+    font-size: var(--fs-12);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 0 20px;
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    border: 1px solid var(--color-primary);
+    border-radius: 0;
+    font-size: var(--fs-13);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: #ffffff;
+    color: var(--color-primary);
+  }
+  .btn-primary:disabled {
+    background: #cccccc;
+    border-color: #cccccc;
+    color: #333333;
+    cursor: not-allowed;
+  }
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 0 20px;
+    background: #ffffff;
+    color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    border-radius: 0;
+    font-size: var(--fs-13);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+  }
+  .btn-secondary:hover:not(:disabled) {
+    background: var(--color-primary);
+    color: #ffffff;
+  }
+  .field {
+    width: 100%;
+    min-height: 48px;
+    padding: 0 12px;
+    font-size: 16px;
+    color: var(--color-text);
+    background: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 0;
+  }
+  .field:focus {
+    border-color: #000000;
+  }
+  .field-error {
+    border-color: var(--color-sale);
+  }
+  .text-link {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .section-space {
+    margin-top: var(--space-8);
+  }
+  @media (min-width: 990px) {
+    .heading-hero { font-size: var(--fs-40); }
+    .heading-section { font-size: var(--fs-28); }
+    .section-space { margin-top: var(--space-16); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Hide scrollbars on horizontal rails while preserving keyboard scroll */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Touch devices always show quick add; pointer devices reveal on hover/focus */
+.quick-add-bar {
+  opacity: 1;
+  transition: opacity var(--dur-fast) var(--ease);
+}
+@media (hover: hover) and (pointer: fine) {
+  .quick-add-bar {
+    opacity: 0;
+  }
+  .group:hover .quick-add-bar,
+  .group:focus-within .quick-add-bar {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

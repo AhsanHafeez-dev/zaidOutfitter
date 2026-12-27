@@ -1,0 +1,5792 @@
+[
+  {
+    "id": "prod_001",
+    "slug": "apex-runner-01",
+    "title": "Apex Runner 01",
+    "description": "Low-top everyday runner with a cushioned mesh footbed and rubber outsole.",
+    "gender": "Men",
+    "category": "Sneakers",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 5490,
+    "compareAtPrice": 7490,
+    "images": [
+      {
+        "src": "/images/products/apex-runner-01-1-1.svg",
+        "alt": "Apex Runner 01 in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-runner-01-1-2.svg",
+        "alt": "Apex Runner 01 in Black, angle view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-runner-01-2-1.svg",
+        "alt": "Apex Runner 01 in White, side view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-runner-01-2-2.svg",
+        "alt": "Apex Runner 01 in White, angle view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-runner-01-3-1.svg",
+        "alt": "Apex Runner 01 in Grey, side view — placeholder image",
+        "color": "Grey"
+      },
+      {
+        "src": "/images/products/apex-runner-01-3-2.svg",
+        "alt": "Apex Runner 01 in Grey, angle view — placeholder image",
+        "color": "Grey"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-001-1-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "sku": "APX-001-1-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 10
+      },
+      {
+        "sku": "APX-001-1-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "sku": "APX-001-1-42",
+        "color": "Black",
+        "size": "42",
+        "stock": 11
+      },
+      {
+        "sku": "APX-001-1-43",
+        "color": "Black",
+        "size": "43",
+        "stock": 5
+      },
+      {
+        "sku": "APX-001-1-44",
+        "color": "Black",
+        "size": "44",
+        "stock": 3
+      },
+      {
+        "sku": "APX-001-1-45",
+        "color": "Black",
+        "size": "45",
+        "stock": 6
+      },
+      {
+        "sku": "APX-001-1-46",
+        "color": "Black",
+        "size": "46",
+        "stock": 4
+      },
+      {
+        "sku": "APX-001-2-39",
+        "color": "White",
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "sku": "APX-001-2-40",
+        "color": "White",
+        "size": "40",
+        "stock": 8
+      },
+      {
+        "sku": "APX-001-2-41",
+        "color": "White",
+        "size": "41",
+        "stock": 6
+      },
+      {
+        "sku": "APX-001-2-42",
+        "color": "White",
+        "size": "42",
+        "stock": 9
+      },
+      {
+        "sku": "APX-001-2-43",
+        "color": "White",
+        "size": "43",
+        "stock": 0
+      },
+      {
+        "sku": "APX-001-2-44",
+        "color": "White",
+        "size": "44",
+        "stock": 10
+      },
+      {
+        "sku": "APX-001-2-45",
+        "color": "White",
+        "size": "45",
+        "stock": 4
+      },
+      {
+        "sku": "APX-001-2-46",
+        "color": "White",
+        "size": "46",
+        "stock": 0
+      },
+      {
+        "sku": "APX-001-3-39",
+        "color": "Grey",
+        "size": "39",
+        "stock": 3
+      },
+      {
+        "sku": "APX-001-3-40",
+        "color": "Grey",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "sku": "APX-001-3-41",
+        "color": "Grey",
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "sku": "APX-001-3-42",
+        "color": "Grey",
+        "size": "42",
+        "stock": 7
+      },
+      {
+        "sku": "APX-001-3-43",
+        "color": "Grey",
+        "size": "43",
+        "stock": 5
+      },
+      {
+        "sku": "APX-001-3-44",
+        "color": "Grey",
+        "size": "44",
+        "stock": 8
+      },
+      {
+        "sku": "APX-001-3-45",
+        "color": "Grey",
+        "size": "45",
+        "stock": 6
+      },
+      {
+        "sku": "APX-001-3-46",
+        "color": "Grey",
+        "size": "46",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "bestSellerRank": 1
+  },
+  {
+    "id": "prod_002",
+    "slug": "apex-court-low",
+    "title": "Court Low Leather",
+    "description": "Clean leather court sneaker with tonal stitching and a padded collar.",
+    "gender": "Men",
+    "category": "Sneakers",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 6290,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-court-low-1-1.svg",
+        "alt": "Court Low Leather in White, side view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-court-low-1-2.svg",
+        "alt": "Court Low Leather in White, angle view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-court-low-2-1.svg",
+        "alt": "Court Low Leather in Bone, side view — placeholder image",
+        "color": "Bone"
+      },
+      {
+        "src": "/images/products/apex-court-low-2-2.svg",
+        "alt": "Court Low Leather in Bone, angle view — placeholder image",
+        "color": "Bone"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-002-1-39",
+        "color": "White",
+        "size": "39",
+        "stock": 7
+      },
+      {
+        "sku": "APX-002-1-40",
+        "color": "White",
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "sku": "APX-002-1-41",
+        "color": "White",
+        "size": "41",
+        "stock": 8
+      },
+      {
+        "sku": "APX-002-1-42",
+        "color": "White",
+        "size": "42",
+        "stock": 6
+      },
+      {
+        "sku": "APX-002-1-43",
+        "color": "White",
+        "size": "43",
+        "stock": 9
+      },
+      {
+        "sku": "APX-002-1-44",
+        "color": "White",
+        "size": "44",
+        "stock": 0
+      },
+      {
+        "sku": "APX-002-1-45",
+        "color": "White",
+        "size": "45",
+        "stock": 10
+      },
+      {
+        "sku": "APX-002-1-46",
+        "color": "White",
+        "size": "46",
+        "stock": 4
+      },
+      {
+        "sku": "APX-002-2-39",
+        "color": "Bone",
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "sku": "APX-002-2-40",
+        "color": "Bone",
+        "size": "40",
+        "stock": 3
+      },
+      {
+        "sku": "APX-002-2-41",
+        "color": "Bone",
+        "size": "41",
+        "stock": 6
+      },
+      {
+        "sku": "APX-002-2-42",
+        "color": "Bone",
+        "size": "42",
+        "stock": 4
+      },
+      {
+        "sku": "APX-002-2-43",
+        "color": "Bone",
+        "size": "43",
+        "stock": 7
+      },
+      {
+        "sku": "APX-002-2-44",
+        "color": "Bone",
+        "size": "44",
+        "stock": 5
+      },
+      {
+        "sku": "APX-002-2-45",
+        "color": "Bone",
+        "size": "45",
+        "stock": 8
+      },
+      {
+        "sku": "APX-002-2-46",
+        "color": "Bone",
+        "size": "46",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-30T00:00:00.000Z",
+    "bestSellerRank": 2
+  },
+  {
+    "id": "prod_003",
+    "slug": "apex-street-knit",
+    "title": "Street Knit Trainer",
+    "description": "Breathable knit upper built for all-day city wear.",
+    "gender": "Men",
+    "category": "Sneakers",
+    "fit": "Wide",
+    "season": "Summer",
+    "price": 4990,
+    "compareAtPrice": 6490,
+    "images": [
+      {
+        "src": "/images/products/apex-street-knit-1-1.svg",
+        "alt": "Street Knit Trainer in Charcoal, side view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-street-knit-1-2.svg",
+        "alt": "Street Knit Trainer in Charcoal, angle view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-street-knit-2-1.svg",
+        "alt": "Street Knit Trainer in Stone, side view — placeholder image",
+        "color": "Stone"
+      },
+      {
+        "src": "/images/products/apex-street-knit-2-2.svg",
+        "alt": "Street Knit Trainer in Stone, angle view — placeholder image",
+        "color": "Stone"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-003-1-39",
+        "color": "Charcoal",
+        "size": "39",
+        "stock": 11
+      },
+      {
+        "sku": "APX-003-1-40",
+        "color": "Charcoal",
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "sku": "APX-003-1-41",
+        "color": "Charcoal",
+        "size": "41",
+        "stock": 3
+      },
+      {
+        "sku": "APX-003-1-42",
+        "color": "Charcoal",
+        "size": "42",
+        "stock": 6
+      },
+      {
+        "sku": "APX-003-1-43",
+        "color": "Charcoal",
+        "size": "43",
+        "stock": 4
+      },
+      {
+        "sku": "APX-003-1-44",
+        "color": "Charcoal",
+        "size": "44",
+        "stock": 7
+      },
+      {
+        "sku": "APX-003-1-45",
+        "color": "Charcoal",
+        "size": "45",
+        "stock": 5
+      },
+      {
+        "sku": "APX-003-1-46",
+        "color": "Charcoal",
+        "size": "46",
+        "stock": 8
+      },
+      {
+        "sku": "APX-003-2-39",
+        "color": "Stone",
+        "size": "39",
+        "stock": 9
+      },
+      {
+        "sku": "APX-003-2-40",
+        "color": "Stone",
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "sku": "APX-003-2-41",
+        "color": "Stone",
+        "size": "41",
+        "stock": 10
+      },
+      {
+        "sku": "APX-003-2-42",
+        "color": "Stone",
+        "size": "42",
+        "stock": 4
+      },
+      {
+        "sku": "APX-003-2-43",
+        "color": "Stone",
+        "size": "43",
+        "stock": 11
+      },
+      {
+        "sku": "APX-003-2-44",
+        "color": "Stone",
+        "size": "44",
+        "stock": 5
+      },
+      {
+        "sku": "APX-003-2-45",
+        "color": "Stone",
+        "size": "45",
+        "stock": 3
+      },
+      {
+        "sku": "APX-003-2-46",
+        "color": "Stone",
+        "size": "46",
+        "stock": 6
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-29T00:00:00.000Z",
+    "bestSellerRank": 3
+  },
+  {
+    "id": "prod_004",
+    "slug": "apex-oxford-classic",
+    "title": "Classic Cap-Toe Oxford",
+    "description": "Polished cap-toe Oxford with a welted sole for formal occasions.",
+    "gender": "Men",
+    "category": "Formal",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 7990,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-oxford-classic-1-1.svg",
+        "alt": "Classic Cap-Toe Oxford in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-oxford-classic-1-2.svg",
+        "alt": "Classic Cap-Toe Oxford in Black, angle view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-oxford-classic-2-1.svg",
+        "alt": "Classic Cap-Toe Oxford in Espresso, side view — placeholder image",
+        "color": "Espresso"
+      },
+      {
+        "src": "/images/products/apex-oxford-classic-2-2.svg",
+        "alt": "Classic Cap-Toe Oxford in Espresso, angle view — placeholder image",
+        "color": "Espresso"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-004-1-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 6
+      },
+      {
+        "sku": "APX-004-1-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 9
+      },
+      {
+        "sku": "APX-004-1-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "sku": "APX-004-1-42",
+        "color": "Black",
+        "size": "42",
+        "stock": 10
+      },
+      {
+        "sku": "APX-004-1-43",
+        "color": "Black",
+        "size": "43",
+        "stock": 4
+      },
+      {
+        "sku": "APX-004-1-44",
+        "color": "Black",
+        "size": "44",
+        "stock": 11
+      },
+      {
+        "sku": "APX-004-1-45",
+        "color": "Black",
+        "size": "45",
+        "stock": 5
+      },
+      {
+        "sku": "APX-004-1-46",
+        "color": "Black",
+        "size": "46",
+        "stock": 3
+      },
+      {
+        "sku": "APX-004-2-39",
+        "color": "Espresso",
+        "size": "39",
+        "stock": 4
+      },
+      {
+        "sku": "APX-004-2-40",
+        "color": "Espresso",
+        "size": "40",
+        "stock": 7
+      },
+      {
+        "sku": "APX-004-2-41",
+        "color": "Espresso",
+        "size": "41",
+        "stock": 5
+      },
+      {
+        "sku": "APX-004-2-42",
+        "color": "Espresso",
+        "size": "42",
+        "stock": 8
+      },
+      {
+        "sku": "APX-004-2-43",
+        "color": "Espresso",
+        "size": "43",
+        "stock": 6
+      },
+      {
+        "sku": "APX-004-2-44",
+        "color": "Espresso",
+        "size": "44",
+        "stock": 9
+      },
+      {
+        "sku": "APX-004-2-45",
+        "color": "Espresso",
+        "size": "45",
+        "stock": 0
+      },
+      {
+        "sku": "APX-004-2-46",
+        "color": "Espresso",
+        "size": "46",
+        "stock": 10
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "bestSellerRank": 4
+  },
+  {
+    "id": "prod_005",
+    "slug": "apex-derby-suede",
+    "title": "Suede Derby",
+    "description": "Soft suede derby with a rounded toe and flexible lining.",
+    "gender": "Men",
+    "category": "Formal",
+    "fit": "Wide",
+    "season": "Winter",
+    "price": 8490,
+    "compareAtPrice": 9990,
+    "images": [
+      {
+        "src": "/images/products/apex-derby-suede-1-1.svg",
+        "alt": "Suede Derby in Tan, side view — placeholder image",
+        "color": "Tan"
+      },
+      {
+        "src": "/images/products/apex-derby-suede-1-2.svg",
+        "alt": "Suede Derby in Tan, angle view — placeholder image",
+        "color": "Tan"
+      },
+      {
+        "src": "/images/products/apex-derby-suede-2-1.svg",
+        "alt": "Suede Derby in Navy, side view — placeholder image",
+        "color": "Navy"
+      },
+      {
+        "src": "/images/products/apex-derby-suede-2-2.svg",
+        "alt": "Suede Derby in Navy, angle view — placeholder image",
+        "color": "Navy"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-005-1-39",
+        "color": "Tan",
+        "size": "39",
+        "stock": 6
+      },
+      {
+        "sku": "APX-005-1-40",
+        "color": "Tan",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "sku": "APX-005-1-41",
+        "color": "Tan",
+        "size": "41",
+        "stock": 7
+      },
+      {
+        "sku": "APX-005-1-42",
+        "color": "Tan",
+        "size": "42",
+        "stock": 5
+      },
+      {
+        "sku": "APX-005-1-43",
+        "color": "Tan",
+        "size": "43",
+        "stock": 8
+      },
+      {
+        "sku": "APX-005-1-44",
+        "color": "Tan",
+        "size": "44",
+        "stock": 6
+      },
+      {
+        "sku": "APX-005-1-45",
+        "color": "Tan",
+        "size": "45",
+        "stock": 9
+      },
+      {
+        "sku": "APX-005-1-46",
+        "color": "Tan",
+        "size": "46",
+        "stock": 0
+      },
+      {
+        "sku": "APX-005-2-39",
+        "color": "Navy",
+        "size": "39",
+        "stock": 4
+      },
+      {
+        "sku": "APX-005-2-40",
+        "color": "Navy",
+        "size": "40",
+        "stock": 11
+      },
+      {
+        "sku": "APX-005-2-41",
+        "color": "Navy",
+        "size": "41",
+        "stock": 5
+      },
+      {
+        "sku": "APX-005-2-42",
+        "color": "Navy",
+        "size": "42",
+        "stock": 3
+      },
+      {
+        "sku": "APX-005-2-43",
+        "color": "Navy",
+        "size": "43",
+        "stock": 6
+      },
+      {
+        "sku": "APX-005-2-44",
+        "color": "Navy",
+        "size": "44",
+        "stock": 4
+      },
+      {
+        "sku": "APX-005-2-45",
+        "color": "Navy",
+        "size": "45",
+        "stock": 7
+      },
+      {
+        "sku": "APX-005-2-46",
+        "color": "Navy",
+        "size": "46",
+        "stock": 5
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-27T00:00:00.000Z",
+    "bestSellerRank": 5
+  },
+  {
+    "id": "prod_006",
+    "slug": "apex-penny-loafer",
+    "title": "Penny Loafer",
+    "description": "Slip-on penny loafer with a stacked low heel.",
+    "gender": "Men",
+    "category": "Loafers",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 6890,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-penny-loafer-1-1.svg",
+        "alt": "Penny Loafer in Espresso, side view — placeholder image",
+        "color": "Espresso"
+      },
+      {
+        "src": "/images/products/apex-penny-loafer-1-2.svg",
+        "alt": "Penny Loafer in Espresso, angle view — placeholder image",
+        "color": "Espresso"
+      },
+      {
+        "src": "/images/products/apex-penny-loafer-2-1.svg",
+        "alt": "Penny Loafer in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-penny-loafer-2-2.svg",
+        "alt": "Penny Loafer in Black, angle view — placeholder image",
+        "color": "Black"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-006-1-39",
+        "color": "Espresso",
+        "size": "39",
+        "stock": 10
+      },
+      {
+        "sku": "APX-006-1-40",
+        "color": "Espresso",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "sku": "APX-006-1-41",
+        "color": "Espresso",
+        "size": "41",
+        "stock": 11
+      },
+      {
+        "sku": "APX-006-1-42",
+        "color": "Espresso",
+        "size": "42",
+        "stock": 5
+      },
+      {
+        "sku": "APX-006-1-43",
+        "color": "Espresso",
+        "size": "43",
+        "stock": 3
+      },
+      {
+        "sku": "APX-006-1-44",
+        "color": "Espresso",
+        "size": "44",
+        "stock": 6
+      },
+      {
+        "sku": "APX-006-1-45",
+        "color": "Espresso",
+        "size": "45",
+        "stock": 4
+      },
+      {
+        "sku": "APX-006-1-46",
+        "color": "Espresso",
+        "size": "46",
+        "stock": 7
+      },
+      {
+        "sku": "APX-006-2-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 8
+      },
+      {
+        "sku": "APX-006-2-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "sku": "APX-006-2-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 9
+      },
+      {
+        "sku": "APX-006-2-42",
+        "color": "Black",
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "sku": "APX-006-2-43",
+        "color": "Black",
+        "size": "43",
+        "stock": 10
+      },
+      {
+        "sku": "APX-006-2-44",
+        "color": "Black",
+        "size": "44",
+        "stock": 4
+      },
+      {
+        "sku": "APX-006-2-45",
+        "color": "Black",
+        "size": "45",
+        "stock": 11
+      },
+      {
+        "sku": "APX-006-2-46",
+        "color": "Black",
+        "size": "46",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-26T00:00:00.000Z",
+    "bestSellerRank": 6
+  },
+  {
+    "id": "prod_007",
+    "slug": "apex-tassel-loafer",
+    "title": "Tassel Loafer",
+    "description": "Soft leather tassel loafer finished with a contrasting welt.",
+    "gender": "Men",
+    "category": "Loafers",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 7290,
+    "compareAtPrice": 8990,
+    "images": [
+      {
+        "src": "/images/products/apex-tassel-loafer-1-1.svg",
+        "alt": "Tassel Loafer in Oxblood, side view — placeholder image",
+        "color": "Oxblood"
+      },
+      {
+        "src": "/images/products/apex-tassel-loafer-1-2.svg",
+        "alt": "Tassel Loafer in Oxblood, angle view — placeholder image",
+        "color": "Oxblood"
+      },
+      {
+        "src": "/images/products/apex-tassel-loafer-2-1.svg",
+        "alt": "Tassel Loafer in Charcoal, side view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-tassel-loafer-2-2.svg",
+        "alt": "Tassel Loafer in Charcoal, angle view — placeholder image",
+        "color": "Charcoal"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-007-1-39",
+        "color": "Oxblood",
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "sku": "APX-007-1-40",
+        "color": "Oxblood",
+        "size": "40",
+        "stock": 8
+      },
+      {
+        "sku": "APX-007-1-41",
+        "color": "Oxblood",
+        "size": "41",
+        "stock": 6
+      },
+      {
+        "sku": "APX-007-1-42",
+        "color": "Oxblood",
+        "size": "42",
+        "stock": 9
+      },
+      {
+        "sku": "APX-007-1-43",
+        "color": "Oxblood",
+        "size": "43",
+        "stock": 0
+      },
+      {
+        "sku": "APX-007-1-44",
+        "color": "Oxblood",
+        "size": "44",
+        "stock": 10
+      },
+      {
+        "sku": "APX-007-1-45",
+        "color": "Oxblood",
+        "size": "45",
+        "stock": 4
+      },
+      {
+        "sku": "APX-007-1-46",
+        "color": "Oxblood",
+        "size": "46",
+        "stock": 11
+      },
+      {
+        "sku": "APX-007-2-39",
+        "color": "Charcoal",
+        "size": "39",
+        "stock": 3
+      },
+      {
+        "sku": "APX-007-2-40",
+        "color": "Charcoal",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "sku": "APX-007-2-41",
+        "color": "Charcoal",
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "sku": "APX-007-2-42",
+        "color": "Charcoal",
+        "size": "42",
+        "stock": 7
+      },
+      {
+        "sku": "APX-007-2-43",
+        "color": "Charcoal",
+        "size": "43",
+        "stock": 5
+      },
+      {
+        "sku": "APX-007-2-44",
+        "color": "Charcoal",
+        "size": "44",
+        "stock": 8
+      },
+      {
+        "sku": "APX-007-2-45",
+        "color": "Charcoal",
+        "size": "45",
+        "stock": 6
+      },
+      {
+        "sku": "APX-007-2-46",
+        "color": "Charcoal",
+        "size": "46",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-25T00:00:00.000Z",
+    "bestSellerRank": 7
+  },
+  {
+    "id": "prod_008",
+    "slug": "apex-trek-boot",
+    "title": "Trek Ankle Boot",
+    "description": "Lace-up ankle boot with a gripped lug outsole.",
+    "gender": "Men",
+    "category": "Boots",
+    "fit": "Wide",
+    "season": "Winter",
+    "price": 9490,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-trek-boot-1-1.svg",
+        "alt": "Trek Ankle Boot in Charcoal, side view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-trek-boot-1-2.svg",
+        "alt": "Trek Ankle Boot in Charcoal, angle view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-trek-boot-2-1.svg",
+        "alt": "Trek Ankle Boot in Tan, side view — placeholder image",
+        "color": "Tan"
+      },
+      {
+        "src": "/images/products/apex-trek-boot-2-2.svg",
+        "alt": "Trek Ankle Boot in Tan, angle view — placeholder image",
+        "color": "Tan"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-008-1-39",
+        "color": "Charcoal",
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "sku": "APX-008-1-40",
+        "color": "Charcoal",
+        "size": "40",
+        "stock": 3
+      },
+      {
+        "sku": "APX-008-1-41",
+        "color": "Charcoal",
+        "size": "41",
+        "stock": 6
+      },
+      {
+        "sku": "APX-008-1-42",
+        "color": "Charcoal",
+        "size": "42",
+        "stock": 4
+      },
+      {
+        "sku": "APX-008-1-43",
+        "color": "Charcoal",
+        "size": "43",
+        "stock": 7
+      },
+      {
+        "sku": "APX-008-1-44",
+        "color": "Charcoal",
+        "size": "44",
+        "stock": 5
+      },
+      {
+        "sku": "APX-008-1-45",
+        "color": "Charcoal",
+        "size": "45",
+        "stock": 8
+      },
+      {
+        "sku": "APX-008-1-46",
+        "color": "Charcoal",
+        "size": "46",
+        "stock": 6
+      },
+      {
+        "sku": "APX-008-2-39",
+        "color": "Tan",
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "sku": "APX-008-2-40",
+        "color": "Tan",
+        "size": "40",
+        "stock": 10
+      },
+      {
+        "sku": "APX-008-2-41",
+        "color": "Tan",
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "sku": "APX-008-2-42",
+        "color": "Tan",
+        "size": "42",
+        "stock": 11
+      },
+      {
+        "sku": "APX-008-2-43",
+        "color": "Tan",
+        "size": "43",
+        "stock": 5
+      },
+      {
+        "sku": "APX-008-2-44",
+        "color": "Tan",
+        "size": "44",
+        "stock": 3
+      },
+      {
+        "sku": "APX-008-2-45",
+        "color": "Tan",
+        "size": "45",
+        "stock": 6
+      },
+      {
+        "sku": "APX-008-2-46",
+        "color": "Tan",
+        "size": "46",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-24T00:00:00.000Z",
+    "bestSellerRank": 8
+  },
+  {
+    "id": "prod_009",
+    "slug": "apex-chelsea-boot",
+    "title": "Chelsea Boot",
+    "description": "Elastic-sided Chelsea boot with a pull tab and sleek profile.",
+    "gender": "Men",
+    "category": "Boots",
+    "fit": "Regular",
+    "season": "Winter",
+    "price": 9990,
+    "compareAtPrice": 12490,
+    "images": [
+      {
+        "src": "/images/products/apex-chelsea-boot-1-1.svg",
+        "alt": "Chelsea Boot in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-chelsea-boot-1-2.svg",
+        "alt": "Chelsea Boot in Black, angle view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-chelsea-boot-2-1.svg",
+        "alt": "Chelsea Boot in Espresso, side view — placeholder image",
+        "color": "Espresso"
+      },
+      {
+        "src": "/images/products/apex-chelsea-boot-2-2.svg",
+        "alt": "Chelsea Boot in Espresso, angle view — placeholder image",
+        "color": "Espresso"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-009-1-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 9
+      },
+      {
+        "sku": "APX-009-1-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "sku": "APX-009-1-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 10
+      },
+      {
+        "sku": "APX-009-1-42",
+        "color": "Black",
+        "size": "42",
+        "stock": 4
+      },
+      {
+        "sku": "APX-009-1-43",
+        "color": "Black",
+        "size": "43",
+        "stock": 11
+      },
+      {
+        "sku": "APX-009-1-44",
+        "color": "Black",
+        "size": "44",
+        "stock": 5
+      },
+      {
+        "sku": "APX-009-1-45",
+        "color": "Black",
+        "size": "45",
+        "stock": 3
+      },
+      {
+        "sku": "APX-009-1-46",
+        "color": "Black",
+        "size": "46",
+        "stock": 6
+      },
+      {
+        "sku": "APX-009-2-39",
+        "color": "Espresso",
+        "size": "39",
+        "stock": 7
+      },
+      {
+        "sku": "APX-009-2-40",
+        "color": "Espresso",
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "sku": "APX-009-2-41",
+        "color": "Espresso",
+        "size": "41",
+        "stock": 8
+      },
+      {
+        "sku": "APX-009-2-42",
+        "color": "Espresso",
+        "size": "42",
+        "stock": 6
+      },
+      {
+        "sku": "APX-009-2-43",
+        "color": "Espresso",
+        "size": "43",
+        "stock": 9
+      },
+      {
+        "sku": "APX-009-2-44",
+        "color": "Espresso",
+        "size": "44",
+        "stock": 0
+      },
+      {
+        "sku": "APX-009-2-45",
+        "color": "Espresso",
+        "size": "45",
+        "stock": 10
+      },
+      {
+        "sku": "APX-009-2-46",
+        "color": "Espresso",
+        "size": "46",
+        "stock": 4
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-23T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_010",
+    "slug": "apex-slide-sandal",
+    "title": "Everyday Slide",
+    "description": "Moulded footbed slide with an adjustable wide strap.",
+    "gender": "Men",
+    "category": "Sandals",
+    "fit": "Regular",
+    "season": "Summer",
+    "price": 2990,
+    "compareAtPrice": 3990,
+    "images": [
+      {
+        "src": "/images/products/apex-slide-sandal-1-1.svg",
+        "alt": "Everyday Slide in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-slide-sandal-1-2.svg",
+        "alt": "Everyday Slide in Black, angle view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-slide-sandal-2-1.svg",
+        "alt": "Everyday Slide in Olive, side view — placeholder image",
+        "color": "Olive"
+      },
+      {
+        "src": "/images/products/apex-slide-sandal-2-2.svg",
+        "alt": "Everyday Slide in Olive, angle view — placeholder image",
+        "color": "Olive"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-010-1-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 4
+      },
+      {
+        "sku": "APX-010-1-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 7
+      },
+      {
+        "sku": "APX-010-1-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 5
+      },
+      {
+        "sku": "APX-010-1-42",
+        "color": "Black",
+        "size": "42",
+        "stock": 8
+      },
+      {
+        "sku": "APX-010-1-43",
+        "color": "Black",
+        "size": "43",
+        "stock": 6
+      },
+      {
+        "sku": "APX-010-1-44",
+        "color": "Black",
+        "size": "44",
+        "stock": 9
+      },
+      {
+        "sku": "APX-010-1-45",
+        "color": "Black",
+        "size": "45",
+        "stock": 0
+      },
+      {
+        "sku": "APX-010-1-46",
+        "color": "Black",
+        "size": "46",
+        "stock": 10
+      },
+      {
+        "sku": "APX-010-2-39",
+        "color": "Olive",
+        "size": "39",
+        "stock": 11
+      },
+      {
+        "sku": "APX-010-2-40",
+        "color": "Olive",
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "sku": "APX-010-2-41",
+        "color": "Olive",
+        "size": "41",
+        "stock": 3
+      },
+      {
+        "sku": "APX-010-2-42",
+        "color": "Olive",
+        "size": "42",
+        "stock": 6
+      },
+      {
+        "sku": "APX-010-2-43",
+        "color": "Olive",
+        "size": "43",
+        "stock": 4
+      },
+      {
+        "sku": "APX-010-2-44",
+        "color": "Olive",
+        "size": "44",
+        "stock": 7
+      },
+      {
+        "sku": "APX-010-2-45",
+        "color": "Olive",
+        "size": "45",
+        "stock": 5
+      },
+      {
+        "sku": "APX-010-2-46",
+        "color": "Olive",
+        "size": "46",
+        "stock": 8
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-22T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_011",
+    "slug": "apex-sport-sandal",
+    "title": "Trail Sport Sandal",
+    "description": "Two-strap sport sandal with a textured quick-dry footbed.",
+    "gender": "Men",
+    "category": "Sandals",
+    "fit": "Wide",
+    "season": "Summer",
+    "price": 3690,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-sport-sandal-1-1.svg",
+        "alt": "Trail Sport Sandal in Slate, side view — placeholder image",
+        "color": "Slate"
+      },
+      {
+        "src": "/images/products/apex-sport-sandal-1-2.svg",
+        "alt": "Trail Sport Sandal in Slate, angle view — placeholder image",
+        "color": "Slate"
+      },
+      {
+        "src": "/images/products/apex-sport-sandal-2-1.svg",
+        "alt": "Trail Sport Sandal in Sand, side view — placeholder image",
+        "color": "Sand"
+      },
+      {
+        "src": "/images/products/apex-sport-sandal-2-2.svg",
+        "alt": "Trail Sport Sandal in Sand, angle view — placeholder image",
+        "color": "Sand"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-011-1-39",
+        "color": "Slate",
+        "size": "39",
+        "stock": 4
+      },
+      {
+        "sku": "APX-011-1-40",
+        "color": "Slate",
+        "size": "40",
+        "stock": 11
+      },
+      {
+        "sku": "APX-011-1-41",
+        "color": "Slate",
+        "size": "41",
+        "stock": 5
+      },
+      {
+        "sku": "APX-011-1-42",
+        "color": "Slate",
+        "size": "42",
+        "stock": 3
+      },
+      {
+        "sku": "APX-011-1-43",
+        "color": "Slate",
+        "size": "43",
+        "stock": 6
+      },
+      {
+        "sku": "APX-011-1-44",
+        "color": "Slate",
+        "size": "44",
+        "stock": 4
+      },
+      {
+        "sku": "APX-011-1-45",
+        "color": "Slate",
+        "size": "45",
+        "stock": 7
+      },
+      {
+        "sku": "APX-011-1-46",
+        "color": "Slate",
+        "size": "46",
+        "stock": 5
+      },
+      {
+        "sku": "APX-011-2-39",
+        "color": "Sand",
+        "size": "39",
+        "stock": 6
+      },
+      {
+        "sku": "APX-011-2-40",
+        "color": "Sand",
+        "size": "40",
+        "stock": 9
+      },
+      {
+        "sku": "APX-011-2-41",
+        "color": "Sand",
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "sku": "APX-011-2-42",
+        "color": "Sand",
+        "size": "42",
+        "stock": 10
+      },
+      {
+        "sku": "APX-011-2-43",
+        "color": "Sand",
+        "size": "43",
+        "stock": 4
+      },
+      {
+        "sku": "APX-011-2-44",
+        "color": "Sand",
+        "size": "44",
+        "stock": 11
+      },
+      {
+        "sku": "APX-011-2-45",
+        "color": "Sand",
+        "size": "45",
+        "stock": 5
+      },
+      {
+        "sku": "APX-011-2-46",
+        "color": "Sand",
+        "size": "46",
+        "stock": 3
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-21T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_012",
+    "slug": "apex-house-slipper",
+    "title": "House Slipper",
+    "description": "Quiet indoor slipper with a soft fleece lining.",
+    "gender": "Men",
+    "category": "Slippers",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 2490,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-house-slipper-1-1.svg",
+        "alt": "House Slipper in Charcoal, side view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-house-slipper-1-2.svg",
+        "alt": "House Slipper in Charcoal, angle view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-house-slipper-2-1.svg",
+        "alt": "House Slipper in Stone, side view — placeholder image",
+        "color": "Stone"
+      },
+      {
+        "src": "/images/products/apex-house-slipper-2-2.svg",
+        "alt": "House Slipper in Stone, angle view — placeholder image",
+        "color": "Stone"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-012-1-39",
+        "color": "Charcoal",
+        "size": "39",
+        "stock": 8
+      },
+      {
+        "sku": "APX-012-1-40",
+        "color": "Charcoal",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "sku": "APX-012-1-41",
+        "color": "Charcoal",
+        "size": "41",
+        "stock": 9
+      },
+      {
+        "sku": "APX-012-1-42",
+        "color": "Charcoal",
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "sku": "APX-012-1-43",
+        "color": "Charcoal",
+        "size": "43",
+        "stock": 10
+      },
+      {
+        "sku": "APX-012-1-44",
+        "color": "Charcoal",
+        "size": "44",
+        "stock": 4
+      },
+      {
+        "sku": "APX-012-1-45",
+        "color": "Charcoal",
+        "size": "45",
+        "stock": 11
+      },
+      {
+        "sku": "APX-012-1-46",
+        "color": "Charcoal",
+        "size": "46",
+        "stock": 5
+      },
+      {
+        "sku": "APX-012-2-39",
+        "color": "Stone",
+        "size": "39",
+        "stock": 6
+      },
+      {
+        "sku": "APX-012-2-40",
+        "color": "Stone",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "sku": "APX-012-2-41",
+        "color": "Stone",
+        "size": "41",
+        "stock": 7
+      },
+      {
+        "sku": "APX-012-2-42",
+        "color": "Stone",
+        "size": "42",
+        "stock": 5
+      },
+      {
+        "sku": "APX-012-2-43",
+        "color": "Stone",
+        "size": "43",
+        "stock": 8
+      },
+      {
+        "sku": "APX-012-2-44",
+        "color": "Stone",
+        "size": "44",
+        "stock": 6
+      },
+      {
+        "sku": "APX-012-2-45",
+        "color": "Stone",
+        "size": "45",
+        "stock": 9
+      },
+      {
+        "sku": "APX-012-2-46",
+        "color": "Stone",
+        "size": "46",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-20T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_013",
+    "slug": "apex-court-sport",
+    "title": "Court Sport Low",
+    "description": "Stable court shoe with lateral support and a non-marking sole.",
+    "gender": "Men",
+    "category": "Sports",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 5790,
+    "compareAtPrice": 7290,
+    "images": [
+      {
+        "src": "/images/products/apex-court-sport-1-1.svg",
+        "alt": "Court Sport Low in White, side view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-court-sport-1-2.svg",
+        "alt": "Court Sport Low in White, angle view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-court-sport-2-1.svg",
+        "alt": "Court Sport Low in Navy, side view — placeholder image",
+        "color": "Navy"
+      },
+      {
+        "src": "/images/products/apex-court-sport-2-2.svg",
+        "alt": "Court Sport Low in Navy, angle view — placeholder image",
+        "color": "Navy"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-013-1-39",
+        "color": "White",
+        "size": "39",
+        "stock": 3
+      },
+      {
+        "sku": "APX-013-1-40",
+        "color": "White",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "sku": "APX-013-1-41",
+        "color": "White",
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "sku": "APX-013-1-42",
+        "color": "White",
+        "size": "42",
+        "stock": 7
+      },
+      {
+        "sku": "APX-013-1-43",
+        "color": "White",
+        "size": "43",
+        "stock": 5
+      },
+      {
+        "sku": "APX-013-1-44",
+        "color": "White",
+        "size": "44",
+        "stock": 8
+      },
+      {
+        "sku": "APX-013-1-45",
+        "color": "White",
+        "size": "45",
+        "stock": 6
+      },
+      {
+        "sku": "APX-013-1-46",
+        "color": "White",
+        "size": "46",
+        "stock": 9
+      },
+      {
+        "sku": "APX-013-2-39",
+        "color": "Navy",
+        "size": "39",
+        "stock": 10
+      },
+      {
+        "sku": "APX-013-2-40",
+        "color": "Navy",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "sku": "APX-013-2-41",
+        "color": "Navy",
+        "size": "41",
+        "stock": 11
+      },
+      {
+        "sku": "APX-013-2-42",
+        "color": "Navy",
+        "size": "42",
+        "stock": 5
+      },
+      {
+        "sku": "APX-013-2-43",
+        "color": "Navy",
+        "size": "43",
+        "stock": 3
+      },
+      {
+        "sku": "APX-013-2-44",
+        "color": "Navy",
+        "size": "44",
+        "stock": 6
+      },
+      {
+        "sku": "APX-013-2-45",
+        "color": "Navy",
+        "size": "45",
+        "stock": 4
+      },
+      {
+        "sku": "APX-013-2-46",
+        "color": "Navy",
+        "size": "46",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-19T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_014",
+    "slug": "apex-track-spike",
+    "title": "Track Trainer",
+    "description": "Lightweight training shoe with a responsive foam midsole.",
+    "gender": "Men",
+    "category": "Sports",
+    "fit": "Wide",
+    "season": "Summer",
+    "price": 6190,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-track-spike-1-1.svg",
+        "alt": "Track Trainer in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-track-spike-1-2.svg",
+        "alt": "Track Trainer in Black, angle view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-track-spike-2-1.svg",
+        "alt": "Track Trainer in Olive, side view — placeholder image",
+        "color": "Olive"
+      },
+      {
+        "src": "/images/products/apex-track-spike-2-2.svg",
+        "alt": "Track Trainer in Olive, angle view — placeholder image",
+        "color": "Olive"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-014-1-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "sku": "APX-014-1-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 10
+      },
+      {
+        "sku": "APX-014-1-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "sku": "APX-014-1-42",
+        "color": "Black",
+        "size": "42",
+        "stock": 11
+      },
+      {
+        "sku": "APX-014-1-43",
+        "color": "Black",
+        "size": "43",
+        "stock": 5
+      },
+      {
+        "sku": "APX-014-1-44",
+        "color": "Black",
+        "size": "44",
+        "stock": 3
+      },
+      {
+        "sku": "APX-014-1-45",
+        "color": "Black",
+        "size": "45",
+        "stock": 6
+      },
+      {
+        "sku": "APX-014-1-46",
+        "color": "Black",
+        "size": "46",
+        "stock": 4
+      },
+      {
+        "sku": "APX-014-2-39",
+        "color": "Olive",
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "sku": "APX-014-2-40",
+        "color": "Olive",
+        "size": "40",
+        "stock": 8
+      },
+      {
+        "sku": "APX-014-2-41",
+        "color": "Olive",
+        "size": "41",
+        "stock": 6
+      },
+      {
+        "sku": "APX-014-2-42",
+        "color": "Olive",
+        "size": "42",
+        "stock": 9
+      },
+      {
+        "sku": "APX-014-2-43",
+        "color": "Olive",
+        "size": "43",
+        "stock": 0
+      },
+      {
+        "sku": "APX-014-2-44",
+        "color": "Olive",
+        "size": "44",
+        "stock": 10
+      },
+      {
+        "sku": "APX-014-2-45",
+        "color": "Olive",
+        "size": "45",
+        "stock": 4
+      },
+      {
+        "sku": "APX-014-2-46",
+        "color": "Olive",
+        "size": "46",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-18T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_015",
+    "slug": "apex-suede-runner",
+    "title": "Suede Retro Runner",
+    "description": "Suede-panel retro runner on a gum rubber outsole.",
+    "gender": "Men",
+    "category": "Sneakers",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 6690,
+    "compareAtPrice": 8490,
+    "images": [
+      {
+        "src": "/images/products/apex-suede-runner-1-1.svg",
+        "alt": "Suede Retro Runner in Sand, side view — placeholder image",
+        "color": "Sand"
+      },
+      {
+        "src": "/images/products/apex-suede-runner-1-2.svg",
+        "alt": "Suede Retro Runner in Sand, angle view — placeholder image",
+        "color": "Sand"
+      },
+      {
+        "src": "/images/products/apex-suede-runner-2-1.svg",
+        "alt": "Suede Retro Runner in Navy, side view — placeholder image",
+        "color": "Navy"
+      },
+      {
+        "src": "/images/products/apex-suede-runner-2-2.svg",
+        "alt": "Suede Retro Runner in Navy, angle view — placeholder image",
+        "color": "Navy"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-015-1-39",
+        "color": "Sand",
+        "size": "39",
+        "stock": 7
+      },
+      {
+        "sku": "APX-015-1-40",
+        "color": "Sand",
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "sku": "APX-015-1-41",
+        "color": "Sand",
+        "size": "41",
+        "stock": 8
+      },
+      {
+        "sku": "APX-015-1-42",
+        "color": "Sand",
+        "size": "42",
+        "stock": 6
+      },
+      {
+        "sku": "APX-015-1-43",
+        "color": "Sand",
+        "size": "43",
+        "stock": 9
+      },
+      {
+        "sku": "APX-015-1-44",
+        "color": "Sand",
+        "size": "44",
+        "stock": 0
+      },
+      {
+        "sku": "APX-015-1-45",
+        "color": "Sand",
+        "size": "45",
+        "stock": 10
+      },
+      {
+        "sku": "APX-015-1-46",
+        "color": "Sand",
+        "size": "46",
+        "stock": 4
+      },
+      {
+        "sku": "APX-015-2-39",
+        "color": "Navy",
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "sku": "APX-015-2-40",
+        "color": "Navy",
+        "size": "40",
+        "stock": 3
+      },
+      {
+        "sku": "APX-015-2-41",
+        "color": "Navy",
+        "size": "41",
+        "stock": 6
+      },
+      {
+        "sku": "APX-015-2-42",
+        "color": "Navy",
+        "size": "42",
+        "stock": 4
+      },
+      {
+        "sku": "APX-015-2-43",
+        "color": "Navy",
+        "size": "43",
+        "stock": 7
+      },
+      {
+        "sku": "APX-015-2-44",
+        "color": "Navy",
+        "size": "44",
+        "stock": 5
+      },
+      {
+        "sku": "APX-015-2-45",
+        "color": "Navy",
+        "size": "45",
+        "stock": 8
+      },
+      {
+        "sku": "APX-015-2-46",
+        "color": "Navy",
+        "size": "46",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-17T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_016",
+    "slug": "apex-monk-strap",
+    "title": "Double Monk Strap",
+    "description": "Double monk strap dress shoe with brushed buckles.",
+    "gender": "Men",
+    "category": "Formal",
+    "fit": "Regular",
+    "season": "Winter",
+    "price": 8990,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-monk-strap-1-1.svg",
+        "alt": "Double Monk Strap in Burgundy, side view — placeholder image",
+        "color": "Burgundy"
+      },
+      {
+        "src": "/images/products/apex-monk-strap-1-2.svg",
+        "alt": "Double Monk Strap in Burgundy, angle view — placeholder image",
+        "color": "Burgundy"
+      },
+      {
+        "src": "/images/products/apex-monk-strap-2-1.svg",
+        "alt": "Double Monk Strap in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-monk-strap-2-2.svg",
+        "alt": "Double Monk Strap in Black, angle view — placeholder image",
+        "color": "Black"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-016-1-39",
+        "color": "Burgundy",
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-1-40",
+        "color": "Burgundy",
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-1-41",
+        "color": "Burgundy",
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-1-42",
+        "color": "Burgundy",
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-1-43",
+        "color": "Burgundy",
+        "size": "43",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-1-44",
+        "color": "Burgundy",
+        "size": "44",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-1-45",
+        "color": "Burgundy",
+        "size": "45",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-1-46",
+        "color": "Burgundy",
+        "size": "46",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-2-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-2-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-2-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-2-42",
+        "color": "Black",
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-2-43",
+        "color": "Black",
+        "size": "43",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-2-44",
+        "color": "Black",
+        "size": "44",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-2-45",
+        "color": "Black",
+        "size": "45",
+        "stock": 0
+      },
+      {
+        "sku": "APX-016-2-46",
+        "color": "Black",
+        "size": "46",
+        "stock": 0
+      }
+    ],
+    "status": "coming_soon",
+    "createdAt": "2026-11-16T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_017",
+    "slug": "apex-block-heel",
+    "title": "Block Heel Pump",
+    "description": "Mid block heel with a cushioned insole and square toe.",
+    "gender": "Women",
+    "category": "Heels",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 6990,
+    "compareAtPrice": 8990,
+    "images": [
+      {
+        "src": "/images/products/apex-block-heel-1-1.svg",
+        "alt": "Block Heel Pump in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-block-heel-1-2.svg",
+        "alt": "Block Heel Pump in Black, angle view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-block-heel-2-1.svg",
+        "alt": "Block Heel Pump in Bone, side view — placeholder image",
+        "color": "Bone"
+      },
+      {
+        "src": "/images/products/apex-block-heel-2-2.svg",
+        "alt": "Block Heel Pump in Bone, angle view — placeholder image",
+        "color": "Bone"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-017-1-35",
+        "color": "Black",
+        "size": "35",
+        "stock": 6
+      },
+      {
+        "sku": "APX-017-1-36",
+        "color": "Black",
+        "size": "36",
+        "stock": 9
+      },
+      {
+        "sku": "APX-017-1-37",
+        "color": "Black",
+        "size": "37",
+        "stock": 0
+      },
+      {
+        "sku": "APX-017-1-38",
+        "color": "Black",
+        "size": "38",
+        "stock": 10
+      },
+      {
+        "sku": "APX-017-1-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 4
+      },
+      {
+        "sku": "APX-017-1-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 11
+      },
+      {
+        "sku": "APX-017-1-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 5
+      },
+      {
+        "sku": "APX-017-2-35",
+        "color": "Bone",
+        "size": "35",
+        "stock": 4
+      },
+      {
+        "sku": "APX-017-2-36",
+        "color": "Bone",
+        "size": "36",
+        "stock": 7
+      },
+      {
+        "sku": "APX-017-2-37",
+        "color": "Bone",
+        "size": "37",
+        "stock": 5
+      },
+      {
+        "sku": "APX-017-2-38",
+        "color": "Bone",
+        "size": "38",
+        "stock": 8
+      },
+      {
+        "sku": "APX-017-2-39",
+        "color": "Bone",
+        "size": "39",
+        "stock": 6
+      },
+      {
+        "sku": "APX-017-2-40",
+        "color": "Bone",
+        "size": "40",
+        "stock": 9
+      },
+      {
+        "sku": "APX-017-2-41",
+        "color": "Bone",
+        "size": "41",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-15T00:00:00.000Z",
+    "bestSellerRank": 17
+  },
+  {
+    "id": "prod_018",
+    "slug": "apex-kitten-heel",
+    "title": "Kitten Heel Slingback",
+    "description": "Low slingback heel with an adjustable strap.",
+    "gender": "Women",
+    "category": "Heels",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 6490,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-kitten-heel-1-1.svg",
+        "alt": "Kitten Heel Slingback in Cream, side view — placeholder image",
+        "color": "Cream"
+      },
+      {
+        "src": "/images/products/apex-kitten-heel-1-2.svg",
+        "alt": "Kitten Heel Slingback in Cream, angle view — placeholder image",
+        "color": "Cream"
+      },
+      {
+        "src": "/images/products/apex-kitten-heel-2-1.svg",
+        "alt": "Kitten Heel Slingback in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-kitten-heel-2-2.svg",
+        "alt": "Kitten Heel Slingback in Black, angle view — placeholder image",
+        "color": "Black"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-018-1-35",
+        "color": "Cream",
+        "size": "35",
+        "stock": 6
+      },
+      {
+        "sku": "APX-018-1-36",
+        "color": "Cream",
+        "size": "36",
+        "stock": 4
+      },
+      {
+        "sku": "APX-018-1-37",
+        "color": "Cream",
+        "size": "37",
+        "stock": 7
+      },
+      {
+        "sku": "APX-018-1-38",
+        "color": "Cream",
+        "size": "38",
+        "stock": 5
+      },
+      {
+        "sku": "APX-018-1-39",
+        "color": "Cream",
+        "size": "39",
+        "stock": 8
+      },
+      {
+        "sku": "APX-018-1-40",
+        "color": "Cream",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "sku": "APX-018-1-41",
+        "color": "Cream",
+        "size": "41",
+        "stock": 9
+      },
+      {
+        "sku": "APX-018-2-35",
+        "color": "Black",
+        "size": "35",
+        "stock": 4
+      },
+      {
+        "sku": "APX-018-2-36",
+        "color": "Black",
+        "size": "36",
+        "stock": 11
+      },
+      {
+        "sku": "APX-018-2-37",
+        "color": "Black",
+        "size": "37",
+        "stock": 5
+      },
+      {
+        "sku": "APX-018-2-38",
+        "color": "Black",
+        "size": "38",
+        "stock": 3
+      },
+      {
+        "sku": "APX-018-2-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 6
+      },
+      {
+        "sku": "APX-018-2-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "sku": "APX-018-2-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-14T00:00:00.000Z",
+    "bestSellerRank": 18
+  },
+  {
+    "id": "prod_019",
+    "slug": "apex-strap-heel",
+    "title": "Strappy Heel Sandal",
+    "description": "Open-toe heel sandal with dual ankle straps.",
+    "gender": "Women",
+    "category": "Heels",
+    "fit": "Regular",
+    "season": "Summer",
+    "price": 7390,
+    "compareAtPrice": 9490,
+    "images": [
+      {
+        "src": "/images/products/apex-strap-heel-1-1.svg",
+        "alt": "Strappy Heel Sandal in Tan, side view — placeholder image",
+        "color": "Tan"
+      },
+      {
+        "src": "/images/products/apex-strap-heel-1-2.svg",
+        "alt": "Strappy Heel Sandal in Tan, angle view — placeholder image",
+        "color": "Tan"
+      },
+      {
+        "src": "/images/products/apex-strap-heel-2-1.svg",
+        "alt": "Strappy Heel Sandal in Oxblood, side view — placeholder image",
+        "color": "Oxblood"
+      },
+      {
+        "src": "/images/products/apex-strap-heel-2-2.svg",
+        "alt": "Strappy Heel Sandal in Oxblood, angle view — placeholder image",
+        "color": "Oxblood"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-019-1-35",
+        "color": "Tan",
+        "size": "35",
+        "stock": 10
+      },
+      {
+        "sku": "APX-019-1-36",
+        "color": "Tan",
+        "size": "36",
+        "stock": 4
+      },
+      {
+        "sku": "APX-019-1-37",
+        "color": "Tan",
+        "size": "37",
+        "stock": 11
+      },
+      {
+        "sku": "APX-019-1-38",
+        "color": "Tan",
+        "size": "38",
+        "stock": 5
+      },
+      {
+        "sku": "APX-019-1-39",
+        "color": "Tan",
+        "size": "39",
+        "stock": 3
+      },
+      {
+        "sku": "APX-019-1-40",
+        "color": "Tan",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "sku": "APX-019-1-41",
+        "color": "Tan",
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "sku": "APX-019-2-35",
+        "color": "Oxblood",
+        "size": "35",
+        "stock": 8
+      },
+      {
+        "sku": "APX-019-2-36",
+        "color": "Oxblood",
+        "size": "36",
+        "stock": 6
+      },
+      {
+        "sku": "APX-019-2-37",
+        "color": "Oxblood",
+        "size": "37",
+        "stock": 9
+      },
+      {
+        "sku": "APX-019-2-38",
+        "color": "Oxblood",
+        "size": "38",
+        "stock": 0
+      },
+      {
+        "sku": "APX-019-2-39",
+        "color": "Oxblood",
+        "size": "39",
+        "stock": 10
+      },
+      {
+        "sku": "APX-019-2-40",
+        "color": "Oxblood",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "sku": "APX-019-2-41",
+        "color": "Oxblood",
+        "size": "41",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "bestSellerRank": 19
+  },
+  {
+    "id": "prod_020",
+    "slug": "apex-ballet-flat",
+    "title": "Ballet Flat",
+    "description": "Soft flat with a rounded toe and bow detail.",
+    "gender": "Women",
+    "category": "Flats",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 4490,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-ballet-flat-1-1.svg",
+        "alt": "Ballet Flat in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-ballet-flat-1-2.svg",
+        "alt": "Ballet Flat in Black, angle view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-ballet-flat-2-1.svg",
+        "alt": "Ballet Flat in Stone, side view — placeholder image",
+        "color": "Stone"
+      },
+      {
+        "src": "/images/products/apex-ballet-flat-2-2.svg",
+        "alt": "Ballet Flat in Stone, angle view — placeholder image",
+        "color": "Stone"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-020-1-35",
+        "color": "Black",
+        "size": "35",
+        "stock": 5
+      },
+      {
+        "sku": "APX-020-1-36",
+        "color": "Black",
+        "size": "36",
+        "stock": 8
+      },
+      {
+        "sku": "APX-020-1-37",
+        "color": "Black",
+        "size": "37",
+        "stock": 6
+      },
+      {
+        "sku": "APX-020-1-38",
+        "color": "Black",
+        "size": "38",
+        "stock": 9
+      },
+      {
+        "sku": "APX-020-1-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "sku": "APX-020-1-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 10
+      },
+      {
+        "sku": "APX-020-1-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "sku": "APX-020-2-35",
+        "color": "Stone",
+        "size": "35",
+        "stock": 3
+      },
+      {
+        "sku": "APX-020-2-36",
+        "color": "Stone",
+        "size": "36",
+        "stock": 6
+      },
+      {
+        "sku": "APX-020-2-37",
+        "color": "Stone",
+        "size": "37",
+        "stock": 4
+      },
+      {
+        "sku": "APX-020-2-38",
+        "color": "Stone",
+        "size": "38",
+        "stock": 7
+      },
+      {
+        "sku": "APX-020-2-39",
+        "color": "Stone",
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "sku": "APX-020-2-40",
+        "color": "Stone",
+        "size": "40",
+        "stock": 8
+      },
+      {
+        "sku": "APX-020-2-41",
+        "color": "Stone",
+        "size": "41",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-12T00:00:00.000Z",
+    "bestSellerRank": 20
+  },
+  {
+    "id": "prod_021",
+    "slug": "apex-loafer-flat",
+    "title": "Structured Loafer Flat",
+    "description": "Polished flat loafer with a padded collar.",
+    "gender": "Women",
+    "category": "Flats",
+    "fit": "Wide",
+    "season": "All Season",
+    "price": 5290,
+    "compareAtPrice": 6490,
+    "images": [
+      {
+        "src": "/images/products/apex-loafer-flat-1-1.svg",
+        "alt": "Structured Loafer Flat in Espresso, side view — placeholder image",
+        "color": "Espresso"
+      },
+      {
+        "src": "/images/products/apex-loafer-flat-1-2.svg",
+        "alt": "Structured Loafer Flat in Espresso, angle view — placeholder image",
+        "color": "Espresso"
+      },
+      {
+        "src": "/images/products/apex-loafer-flat-2-1.svg",
+        "alt": "Structured Loafer Flat in Charcoal, side view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-loafer-flat-2-2.svg",
+        "alt": "Structured Loafer Flat in Charcoal, angle view — placeholder image",
+        "color": "Charcoal"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-021-1-35",
+        "color": "Espresso",
+        "size": "35",
+        "stock": 5
+      },
+      {
+        "sku": "APX-021-1-36",
+        "color": "Espresso",
+        "size": "36",
+        "stock": 3
+      },
+      {
+        "sku": "APX-021-1-37",
+        "color": "Espresso",
+        "size": "37",
+        "stock": 6
+      },
+      {
+        "sku": "APX-021-1-38",
+        "color": "Espresso",
+        "size": "38",
+        "stock": 4
+      },
+      {
+        "sku": "APX-021-1-39",
+        "color": "Espresso",
+        "size": "39",
+        "stock": 7
+      },
+      {
+        "sku": "APX-021-1-40",
+        "color": "Espresso",
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "sku": "APX-021-1-41",
+        "color": "Espresso",
+        "size": "41",
+        "stock": 8
+      },
+      {
+        "sku": "APX-021-2-35",
+        "color": "Charcoal",
+        "size": "35",
+        "stock": 0
+      },
+      {
+        "sku": "APX-021-2-36",
+        "color": "Charcoal",
+        "size": "36",
+        "stock": 10
+      },
+      {
+        "sku": "APX-021-2-37",
+        "color": "Charcoal",
+        "size": "37",
+        "stock": 4
+      },
+      {
+        "sku": "APX-021-2-38",
+        "color": "Charcoal",
+        "size": "38",
+        "stock": 11
+      },
+      {
+        "sku": "APX-021-2-39",
+        "color": "Charcoal",
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "sku": "APX-021-2-40",
+        "color": "Charcoal",
+        "size": "40",
+        "stock": 3
+      },
+      {
+        "sku": "APX-021-2-41",
+        "color": "Charcoal",
+        "size": "41",
+        "stock": 6
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-11T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_022",
+    "slug": "apex-vertex-sneaker",
+    "title": "Vertex Low Sneaker",
+    "description": "Minimal low-top sneaker with a clean cupsole.",
+    "gender": "Women",
+    "category": "Sneakers",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 5790,
+    "compareAtPrice": 7190,
+    "images": [
+      {
+        "src": "/images/products/apex-vertex-sneaker-1-1.svg",
+        "alt": "Vertex Low Sneaker in White, side view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-vertex-sneaker-1-2.svg",
+        "alt": "Vertex Low Sneaker in White, angle view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-vertex-sneaker-2-1.svg",
+        "alt": "Vertex Low Sneaker in Grey, side view — placeholder image",
+        "color": "Grey"
+      },
+      {
+        "src": "/images/products/apex-vertex-sneaker-2-2.svg",
+        "alt": "Vertex Low Sneaker in Grey, angle view — placeholder image",
+        "color": "Grey"
+      },
+      {
+        "src": "/images/products/apex-vertex-sneaker-3-1.svg",
+        "alt": "Vertex Low Sneaker in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-vertex-sneaker-3-2.svg",
+        "alt": "Vertex Low Sneaker in Black, angle view — placeholder image",
+        "color": "Black"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-022-1-35",
+        "color": "White",
+        "size": "35",
+        "stock": 9
+      },
+      {
+        "sku": "APX-022-1-36",
+        "color": "White",
+        "size": "36",
+        "stock": 0
+      },
+      {
+        "sku": "APX-022-1-37",
+        "color": "White",
+        "size": "37",
+        "stock": 10
+      },
+      {
+        "sku": "APX-022-1-38",
+        "color": "White",
+        "size": "38",
+        "stock": 4
+      },
+      {
+        "sku": "APX-022-1-39",
+        "color": "White",
+        "size": "39",
+        "stock": 11
+      },
+      {
+        "sku": "APX-022-1-40",
+        "color": "White",
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "sku": "APX-022-1-41",
+        "color": "White",
+        "size": "41",
+        "stock": 3
+      },
+      {
+        "sku": "APX-022-2-35",
+        "color": "Grey",
+        "size": "35",
+        "stock": 7
+      },
+      {
+        "sku": "APX-022-2-36",
+        "color": "Grey",
+        "size": "36",
+        "stock": 5
+      },
+      {
+        "sku": "APX-022-2-37",
+        "color": "Grey",
+        "size": "37",
+        "stock": 8
+      },
+      {
+        "sku": "APX-022-2-38",
+        "color": "Grey",
+        "size": "38",
+        "stock": 6
+      },
+      {
+        "sku": "APX-022-2-39",
+        "color": "Grey",
+        "size": "39",
+        "stock": 9
+      },
+      {
+        "sku": "APX-022-2-40",
+        "color": "Grey",
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "sku": "APX-022-2-41",
+        "color": "Grey",
+        "size": "41",
+        "stock": 10
+      },
+      {
+        "sku": "APX-022-3-35",
+        "color": "Black",
+        "size": "35",
+        "stock": 5
+      },
+      {
+        "sku": "APX-022-3-36",
+        "color": "Black",
+        "size": "36",
+        "stock": 3
+      },
+      {
+        "sku": "APX-022-3-37",
+        "color": "Black",
+        "size": "37",
+        "stock": 6
+      },
+      {
+        "sku": "APX-022-3-38",
+        "color": "Black",
+        "size": "38",
+        "stock": 4
+      },
+      {
+        "sku": "APX-022-3-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 7
+      },
+      {
+        "sku": "APX-022-3-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "sku": "APX-022-3-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 8
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-10T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_023",
+    "slug": "apex-canvas-court",
+    "title": "Canvas Court Sneaker",
+    "description": "Everyday canvas sneaker with metal eyelets.",
+    "gender": "Women",
+    "category": "Sneakers",
+    "fit": "Regular",
+    "season": "Summer",
+    "price": 3990,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-canvas-court-1-1.svg",
+        "alt": "Canvas Court Sneaker in Cream, side view — placeholder image",
+        "color": "Cream"
+      },
+      {
+        "src": "/images/products/apex-canvas-court-1-2.svg",
+        "alt": "Canvas Court Sneaker in Cream, angle view — placeholder image",
+        "color": "Cream"
+      },
+      {
+        "src": "/images/products/apex-canvas-court-2-1.svg",
+        "alt": "Canvas Court Sneaker in Navy, side view — placeholder image",
+        "color": "Navy"
+      },
+      {
+        "src": "/images/products/apex-canvas-court-2-2.svg",
+        "alt": "Canvas Court Sneaker in Navy, angle view — placeholder image",
+        "color": "Navy"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-023-1-35",
+        "color": "Cream",
+        "size": "35",
+        "stock": 4
+      },
+      {
+        "sku": "APX-023-1-36",
+        "color": "Cream",
+        "size": "36",
+        "stock": 7
+      },
+      {
+        "sku": "APX-023-1-37",
+        "color": "Cream",
+        "size": "37",
+        "stock": 5
+      },
+      {
+        "sku": "APX-023-1-38",
+        "color": "Cream",
+        "size": "38",
+        "stock": 8
+      },
+      {
+        "sku": "APX-023-1-39",
+        "color": "Cream",
+        "size": "39",
+        "stock": 6
+      },
+      {
+        "sku": "APX-023-1-40",
+        "color": "Cream",
+        "size": "40",
+        "stock": 9
+      },
+      {
+        "sku": "APX-023-1-41",
+        "color": "Cream",
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "sku": "APX-023-2-35",
+        "color": "Navy",
+        "size": "35",
+        "stock": 11
+      },
+      {
+        "sku": "APX-023-2-36",
+        "color": "Navy",
+        "size": "36",
+        "stock": 5
+      },
+      {
+        "sku": "APX-023-2-37",
+        "color": "Navy",
+        "size": "37",
+        "stock": 3
+      },
+      {
+        "sku": "APX-023-2-38",
+        "color": "Navy",
+        "size": "38",
+        "stock": 6
+      },
+      {
+        "sku": "APX-023-2-39",
+        "color": "Navy",
+        "size": "39",
+        "stock": 4
+      },
+      {
+        "sku": "APX-023-2-40",
+        "color": "Navy",
+        "size": "40",
+        "stock": 7
+      },
+      {
+        "sku": "APX-023-2-41",
+        "color": "Navy",
+        "size": "41",
+        "stock": 5
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-09T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_024",
+    "slug": "apex-cloud-runner",
+    "title": "Cloud Knit Runner",
+    "description": "Stretch-knit runner with a lightweight foam sole.",
+    "gender": "Women",
+    "category": "Sneakers",
+    "fit": "Wide",
+    "season": "All Season",
+    "price": 6290,
+    "compareAtPrice": 7990,
+    "images": [
+      {
+        "src": "/images/products/apex-cloud-runner-1-1.svg",
+        "alt": "Cloud Knit Runner in Bone, side view — placeholder image",
+        "color": "Bone"
+      },
+      {
+        "src": "/images/products/apex-cloud-runner-1-2.svg",
+        "alt": "Cloud Knit Runner in Bone, angle view — placeholder image",
+        "color": "Bone"
+      },
+      {
+        "src": "/images/products/apex-cloud-runner-2-1.svg",
+        "alt": "Cloud Knit Runner in Slate, side view — placeholder image",
+        "color": "Slate"
+      },
+      {
+        "src": "/images/products/apex-cloud-runner-2-2.svg",
+        "alt": "Cloud Knit Runner in Slate, angle view — placeholder image",
+        "color": "Slate"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-024-1-35",
+        "color": "Bone",
+        "size": "35",
+        "stock": 4
+      },
+      {
+        "sku": "APX-024-1-36",
+        "color": "Bone",
+        "size": "36",
+        "stock": 11
+      },
+      {
+        "sku": "APX-024-1-37",
+        "color": "Bone",
+        "size": "37",
+        "stock": 5
+      },
+      {
+        "sku": "APX-024-1-38",
+        "color": "Bone",
+        "size": "38",
+        "stock": 3
+      },
+      {
+        "sku": "APX-024-1-39",
+        "color": "Bone",
+        "size": "39",
+        "stock": 6
+      },
+      {
+        "sku": "APX-024-1-40",
+        "color": "Bone",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "sku": "APX-024-1-41",
+        "color": "Bone",
+        "size": "41",
+        "stock": 7
+      },
+      {
+        "sku": "APX-024-2-35",
+        "color": "Slate",
+        "size": "35",
+        "stock": 6
+      },
+      {
+        "sku": "APX-024-2-36",
+        "color": "Slate",
+        "size": "36",
+        "stock": 9
+      },
+      {
+        "sku": "APX-024-2-37",
+        "color": "Slate",
+        "size": "37",
+        "stock": 0
+      },
+      {
+        "sku": "APX-024-2-38",
+        "color": "Slate",
+        "size": "38",
+        "stock": 10
+      },
+      {
+        "sku": "APX-024-2-39",
+        "color": "Slate",
+        "size": "39",
+        "stock": 4
+      },
+      {
+        "sku": "APX-024-2-40",
+        "color": "Slate",
+        "size": "40",
+        "stock": 11
+      },
+      {
+        "sku": "APX-024-2-41",
+        "color": "Slate",
+        "size": "41",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-08T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_025",
+    "slug": "apex-winter-boot",
+    "title": "Winter Lace Boot",
+    "description": "Ankle boot with a warm lining and lug sole.",
+    "gender": "Women",
+    "category": "Boots",
+    "fit": "Regular",
+    "season": "Winter",
+    "price": 8990,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-winter-boot-1-1.svg",
+        "alt": "Winter Lace Boot in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-winter-boot-1-2.svg",
+        "alt": "Winter Lace Boot in Black, angle view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-winter-boot-2-1.svg",
+        "alt": "Winter Lace Boot in Espresso, side view — placeholder image",
+        "color": "Espresso"
+      },
+      {
+        "src": "/images/products/apex-winter-boot-2-2.svg",
+        "alt": "Winter Lace Boot in Espresso, angle view — placeholder image",
+        "color": "Espresso"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-025-1-35",
+        "color": "Black",
+        "size": "35",
+        "stock": 8
+      },
+      {
+        "sku": "APX-025-1-36",
+        "color": "Black",
+        "size": "36",
+        "stock": 6
+      },
+      {
+        "sku": "APX-025-1-37",
+        "color": "Black",
+        "size": "37",
+        "stock": 9
+      },
+      {
+        "sku": "APX-025-1-38",
+        "color": "Black",
+        "size": "38",
+        "stock": 0
+      },
+      {
+        "sku": "APX-025-1-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 10
+      },
+      {
+        "sku": "APX-025-1-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "sku": "APX-025-1-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 11
+      },
+      {
+        "sku": "APX-025-2-35",
+        "color": "Espresso",
+        "size": "35",
+        "stock": 6
+      },
+      {
+        "sku": "APX-025-2-36",
+        "color": "Espresso",
+        "size": "36",
+        "stock": 4
+      },
+      {
+        "sku": "APX-025-2-37",
+        "color": "Espresso",
+        "size": "37",
+        "stock": 7
+      },
+      {
+        "sku": "APX-025-2-38",
+        "color": "Espresso",
+        "size": "38",
+        "stock": 5
+      },
+      {
+        "sku": "APX-025-2-39",
+        "color": "Espresso",
+        "size": "39",
+        "stock": 8
+      },
+      {
+        "sku": "APX-025-2-40",
+        "color": "Espresso",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "sku": "APX-025-2-41",
+        "color": "Espresso",
+        "size": "41",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-07T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_026",
+    "slug": "apex-chelsea-w",
+    "title": "Slim Chelsea Boot",
+    "description": "Sleek elastic-sided boot with a low block heel.",
+    "gender": "Women",
+    "category": "Boots",
+    "fit": "Regular",
+    "season": "Winter",
+    "price": 8690,
+    "compareAtPrice": 10990,
+    "images": [
+      {
+        "src": "/images/products/apex-chelsea-w-1-1.svg",
+        "alt": "Slim Chelsea Boot in Oxblood, side view — placeholder image",
+        "color": "Oxblood"
+      },
+      {
+        "src": "/images/products/apex-chelsea-w-1-2.svg",
+        "alt": "Slim Chelsea Boot in Oxblood, angle view — placeholder image",
+        "color": "Oxblood"
+      },
+      {
+        "src": "/images/products/apex-chelsea-w-2-1.svg",
+        "alt": "Slim Chelsea Boot in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-chelsea-w-2-2.svg",
+        "alt": "Slim Chelsea Boot in Black, angle view — placeholder image",
+        "color": "Black"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-026-1-35",
+        "color": "Oxblood",
+        "size": "35",
+        "stock": 3
+      },
+      {
+        "sku": "APX-026-1-36",
+        "color": "Oxblood",
+        "size": "36",
+        "stock": 6
+      },
+      {
+        "sku": "APX-026-1-37",
+        "color": "Oxblood",
+        "size": "37",
+        "stock": 4
+      },
+      {
+        "sku": "APX-026-1-38",
+        "color": "Oxblood",
+        "size": "38",
+        "stock": 7
+      },
+      {
+        "sku": "APX-026-1-39",
+        "color": "Oxblood",
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "sku": "APX-026-1-40",
+        "color": "Oxblood",
+        "size": "40",
+        "stock": 8
+      },
+      {
+        "sku": "APX-026-1-41",
+        "color": "Oxblood",
+        "size": "41",
+        "stock": 6
+      },
+      {
+        "sku": "APX-026-2-35",
+        "color": "Black",
+        "size": "35",
+        "stock": 10
+      },
+      {
+        "sku": "APX-026-2-36",
+        "color": "Black",
+        "size": "36",
+        "stock": 4
+      },
+      {
+        "sku": "APX-026-2-37",
+        "color": "Black",
+        "size": "37",
+        "stock": 11
+      },
+      {
+        "sku": "APX-026-2-38",
+        "color": "Black",
+        "size": "38",
+        "stock": 5
+      },
+      {
+        "sku": "APX-026-2-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 3
+      },
+      {
+        "sku": "APX-026-2-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "sku": "APX-026-2-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-06T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_027",
+    "slug": "apex-flat-sandal",
+    "title": "Minimal Flat Sandal",
+    "description": "Barely-there flat sandal with a padded leather strap.",
+    "gender": "Women",
+    "category": "Sandals",
+    "fit": "Regular",
+    "season": "Summer",
+    "price": 3290,
+    "compareAtPrice": 4290,
+    "images": [
+      {
+        "src": "/images/products/apex-flat-sandal-1-1.svg",
+        "alt": "Minimal Flat Sandal in Sand, side view — placeholder image",
+        "color": "Sand"
+      },
+      {
+        "src": "/images/products/apex-flat-sandal-1-2.svg",
+        "alt": "Minimal Flat Sandal in Sand, angle view — placeholder image",
+        "color": "Sand"
+      },
+      {
+        "src": "/images/products/apex-flat-sandal-2-1.svg",
+        "alt": "Minimal Flat Sandal in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-flat-sandal-2-2.svg",
+        "alt": "Minimal Flat Sandal in Black, angle view — placeholder image",
+        "color": "Black"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-027-1-35",
+        "color": "Sand",
+        "size": "35",
+        "stock": 0
+      },
+      {
+        "sku": "APX-027-1-36",
+        "color": "Sand",
+        "size": "36",
+        "stock": 10
+      },
+      {
+        "sku": "APX-027-1-37",
+        "color": "Sand",
+        "size": "37",
+        "stock": 4
+      },
+      {
+        "sku": "APX-027-1-38",
+        "color": "Sand",
+        "size": "38",
+        "stock": 11
+      },
+      {
+        "sku": "APX-027-1-39",
+        "color": "Sand",
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "sku": "APX-027-1-40",
+        "color": "Sand",
+        "size": "40",
+        "stock": 3
+      },
+      {
+        "sku": "APX-027-1-41",
+        "color": "Sand",
+        "size": "41",
+        "stock": 6
+      },
+      {
+        "sku": "APX-027-2-35",
+        "color": "Black",
+        "size": "35",
+        "stock": 5
+      },
+      {
+        "sku": "APX-027-2-36",
+        "color": "Black",
+        "size": "36",
+        "stock": 8
+      },
+      {
+        "sku": "APX-027-2-37",
+        "color": "Black",
+        "size": "37",
+        "stock": 6
+      },
+      {
+        "sku": "APX-027-2-38",
+        "color": "Black",
+        "size": "38",
+        "stock": 9
+      },
+      {
+        "sku": "APX-027-2-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "sku": "APX-027-2-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 10
+      },
+      {
+        "sku": "APX-027-2-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 4
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-05T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_028",
+    "slug": "apex-gladiator-sandal",
+    "title": "Strap Flat Sandal",
+    "description": "Adjustable multi-strap sandal with a flat sole.",
+    "gender": "Women",
+    "category": "Sandals",
+    "fit": "Wide",
+    "season": "Summer",
+    "price": 3890,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-gladiator-sandal-1-1.svg",
+        "alt": "Strap Flat Sandal in Tan, side view — placeholder image",
+        "color": "Tan"
+      },
+      {
+        "src": "/images/products/apex-gladiator-sandal-1-2.svg",
+        "alt": "Strap Flat Sandal in Tan, angle view — placeholder image",
+        "color": "Tan"
+      },
+      {
+        "src": "/images/products/apex-gladiator-sandal-2-1.svg",
+        "alt": "Strap Flat Sandal in Cream, side view — placeholder image",
+        "color": "Cream"
+      },
+      {
+        "src": "/images/products/apex-gladiator-sandal-2-2.svg",
+        "alt": "Strap Flat Sandal in Cream, angle view — placeholder image",
+        "color": "Cream"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-028-1-35",
+        "color": "Tan",
+        "size": "35",
+        "stock": 7
+      },
+      {
+        "sku": "APX-028-1-36",
+        "color": "Tan",
+        "size": "36",
+        "stock": 5
+      },
+      {
+        "sku": "APX-028-1-37",
+        "color": "Tan",
+        "size": "37",
+        "stock": 8
+      },
+      {
+        "sku": "APX-028-1-38",
+        "color": "Tan",
+        "size": "38",
+        "stock": 6
+      },
+      {
+        "sku": "APX-028-1-39",
+        "color": "Tan",
+        "size": "39",
+        "stock": 9
+      },
+      {
+        "sku": "APX-028-1-40",
+        "color": "Tan",
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "sku": "APX-028-1-41",
+        "color": "Tan",
+        "size": "41",
+        "stock": 10
+      },
+      {
+        "sku": "APX-028-2-35",
+        "color": "Cream",
+        "size": "35",
+        "stock": 5
+      },
+      {
+        "sku": "APX-028-2-36",
+        "color": "Cream",
+        "size": "36",
+        "stock": 3
+      },
+      {
+        "sku": "APX-028-2-37",
+        "color": "Cream",
+        "size": "37",
+        "stock": 6
+      },
+      {
+        "sku": "APX-028-2-38",
+        "color": "Cream",
+        "size": "38",
+        "stock": 4
+      },
+      {
+        "sku": "APX-028-2-39",
+        "color": "Cream",
+        "size": "39",
+        "stock": 7
+      },
+      {
+        "sku": "APX-028-2-40",
+        "color": "Cream",
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "sku": "APX-028-2-41",
+        "color": "Cream",
+        "size": "41",
+        "stock": 8
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-04T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_029",
+    "slug": "apex-soft-slipper",
+    "title": "Soft Mule Slipper",
+    "description": "Open-back mule slipper with a plush insole.",
+    "gender": "Women",
+    "category": "Slippers",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 2290,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-soft-slipper-1-1.svg",
+        "alt": "Soft Mule Slipper in Stone, side view — placeholder image",
+        "color": "Stone"
+      },
+      {
+        "src": "/images/products/apex-soft-slipper-1-2.svg",
+        "alt": "Soft Mule Slipper in Stone, angle view — placeholder image",
+        "color": "Stone"
+      },
+      {
+        "src": "/images/products/apex-soft-slipper-2-1.svg",
+        "alt": "Soft Mule Slipper in Cream, side view — placeholder image",
+        "color": "Cream"
+      },
+      {
+        "src": "/images/products/apex-soft-slipper-2-2.svg",
+        "alt": "Soft Mule Slipper in Cream, angle view — placeholder image",
+        "color": "Cream"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-029-1-35",
+        "color": "Stone",
+        "size": "35",
+        "stock": 11
+      },
+      {
+        "sku": "APX-029-1-36",
+        "color": "Stone",
+        "size": "36",
+        "stock": 5
+      },
+      {
+        "sku": "APX-029-1-37",
+        "color": "Stone",
+        "size": "37",
+        "stock": 3
+      },
+      {
+        "sku": "APX-029-1-38",
+        "color": "Stone",
+        "size": "38",
+        "stock": 6
+      },
+      {
+        "sku": "APX-029-1-39",
+        "color": "Stone",
+        "size": "39",
+        "stock": 4
+      },
+      {
+        "sku": "APX-029-1-40",
+        "color": "Stone",
+        "size": "40",
+        "stock": 7
+      },
+      {
+        "sku": "APX-029-1-41",
+        "color": "Stone",
+        "size": "41",
+        "stock": 5
+      },
+      {
+        "sku": "APX-029-2-35",
+        "color": "Cream",
+        "size": "35",
+        "stock": 9
+      },
+      {
+        "sku": "APX-029-2-36",
+        "color": "Cream",
+        "size": "36",
+        "stock": 0
+      },
+      {
+        "sku": "APX-029-2-37",
+        "color": "Cream",
+        "size": "37",
+        "stock": 10
+      },
+      {
+        "sku": "APX-029-2-38",
+        "color": "Cream",
+        "size": "38",
+        "stock": 4
+      },
+      {
+        "sku": "APX-029-2-39",
+        "color": "Cream",
+        "size": "39",
+        "stock": 11
+      },
+      {
+        "sku": "APX-029-2-40",
+        "color": "Cream",
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "sku": "APX-029-2-41",
+        "color": "Cream",
+        "size": "41",
+        "stock": 3
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-03T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_030",
+    "slug": "apex-studio-trainer",
+    "title": "Studio Trainer",
+    "description": "Versatile training shoe with a stable flat heel.",
+    "gender": "Women",
+    "category": "Sports",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 5990,
+    "compareAtPrice": 7490,
+    "images": [
+      {
+        "src": "/images/products/apex-studio-trainer-1-1.svg",
+        "alt": "Studio Trainer in White, side view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-studio-trainer-1-2.svg",
+        "alt": "Studio Trainer in White, angle view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-studio-trainer-2-1.svg",
+        "alt": "Studio Trainer in Charcoal, side view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-studio-trainer-2-2.svg",
+        "alt": "Studio Trainer in Charcoal, angle view — placeholder image",
+        "color": "Charcoal"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-030-1-35",
+        "color": "White",
+        "size": "35",
+        "stock": 6
+      },
+      {
+        "sku": "APX-030-1-36",
+        "color": "White",
+        "size": "36",
+        "stock": 9
+      },
+      {
+        "sku": "APX-030-1-37",
+        "color": "White",
+        "size": "37",
+        "stock": 0
+      },
+      {
+        "sku": "APX-030-1-38",
+        "color": "White",
+        "size": "38",
+        "stock": 10
+      },
+      {
+        "sku": "APX-030-1-39",
+        "color": "White",
+        "size": "39",
+        "stock": 4
+      },
+      {
+        "sku": "APX-030-1-40",
+        "color": "White",
+        "size": "40",
+        "stock": 11
+      },
+      {
+        "sku": "APX-030-1-41",
+        "color": "White",
+        "size": "41",
+        "stock": 5
+      },
+      {
+        "sku": "APX-030-2-35",
+        "color": "Charcoal",
+        "size": "35",
+        "stock": 4
+      },
+      {
+        "sku": "APX-030-2-36",
+        "color": "Charcoal",
+        "size": "36",
+        "stock": 7
+      },
+      {
+        "sku": "APX-030-2-37",
+        "color": "Charcoal",
+        "size": "37",
+        "stock": 5
+      },
+      {
+        "sku": "APX-030-2-38",
+        "color": "Charcoal",
+        "size": "38",
+        "stock": 8
+      },
+      {
+        "sku": "APX-030-2-39",
+        "color": "Charcoal",
+        "size": "39",
+        "stock": 6
+      },
+      {
+        "sku": "APX-030-2-40",
+        "color": "Charcoal",
+        "size": "40",
+        "stock": 9
+      },
+      {
+        "sku": "APX-030-2-41",
+        "color": "Charcoal",
+        "size": "41",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_031",
+    "slug": "apex-tall-boot",
+    "title": "Knee-High Boot",
+    "description": "Tall pull-on boot with a low block heel.",
+    "gender": "Women",
+    "category": "Boots",
+    "fit": "Regular",
+    "season": "Winter",
+    "price": 11490,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-tall-boot-1-1.svg",
+        "alt": "Knee-High Boot in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-tall-boot-1-2.svg",
+        "alt": "Knee-High Boot in Black, angle view — placeholder image",
+        "color": "Black"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-031-1-35",
+        "color": "Black",
+        "size": "35",
+        "stock": 0
+      },
+      {
+        "sku": "APX-031-1-36",
+        "color": "Black",
+        "size": "36",
+        "stock": 0
+      },
+      {
+        "sku": "APX-031-1-37",
+        "color": "Black",
+        "size": "37",
+        "stock": 0
+      },
+      {
+        "sku": "APX-031-1-38",
+        "color": "Black",
+        "size": "38",
+        "stock": 0
+      },
+      {
+        "sku": "APX-031-1-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "sku": "APX-031-1-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "sku": "APX-031-1-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 0
+      }
+    ],
+    "status": "sold_out",
+    "createdAt": "2026-11-01T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_032",
+    "slug": "apex-slingback-flat",
+    "title": "Pointed Slingback Flat",
+    "description": "Pointed-toe flat with an elasticated slingback.",
+    "gender": "Women",
+    "category": "Flats",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 4890,
+    "compareAtPrice": 5990,
+    "images": [
+      {
+        "src": "/images/products/apex-slingback-flat-1-1.svg",
+        "alt": "Pointed Slingback Flat in Bone, side view — placeholder image",
+        "color": "Bone"
+      },
+      {
+        "src": "/images/products/apex-slingback-flat-1-2.svg",
+        "alt": "Pointed Slingback Flat in Bone, angle view — placeholder image",
+        "color": "Bone"
+      },
+      {
+        "src": "/images/products/apex-slingback-flat-2-1.svg",
+        "alt": "Pointed Slingback Flat in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-slingback-flat-2-2.svg",
+        "alt": "Pointed Slingback Flat in Black, angle view — placeholder image",
+        "color": "Black"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-032-1-35",
+        "color": "Bone",
+        "size": "35",
+        "stock": 10
+      },
+      {
+        "sku": "APX-032-1-36",
+        "color": "Bone",
+        "size": "36",
+        "stock": 4
+      },
+      {
+        "sku": "APX-032-1-37",
+        "color": "Bone",
+        "size": "37",
+        "stock": 11
+      },
+      {
+        "sku": "APX-032-1-38",
+        "color": "Bone",
+        "size": "38",
+        "stock": 5
+      },
+      {
+        "sku": "APX-032-1-39",
+        "color": "Bone",
+        "size": "39",
+        "stock": 3
+      },
+      {
+        "sku": "APX-032-1-40",
+        "color": "Bone",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "sku": "APX-032-1-41",
+        "color": "Bone",
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "sku": "APX-032-2-35",
+        "color": "Black",
+        "size": "35",
+        "stock": 8
+      },
+      {
+        "sku": "APX-032-2-36",
+        "color": "Black",
+        "size": "36",
+        "stock": 6
+      },
+      {
+        "sku": "APX-032-2-37",
+        "color": "Black",
+        "size": "37",
+        "stock": 9
+      },
+      {
+        "sku": "APX-032-2-38",
+        "color": "Black",
+        "size": "38",
+        "stock": 0
+      },
+      {
+        "sku": "APX-032-2-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 10
+      },
+      {
+        "sku": "APX-032-2-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "sku": "APX-032-2-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-31T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_033",
+    "slug": "apex-jr-sport",
+    "title": "Junior Sport Runner",
+    "description": "Lightweight sport runner for active days.",
+    "gender": "Juniors",
+    "category": "Boys",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 3490,
+    "compareAtPrice": 4490,
+    "images": [
+      {
+        "src": "/images/products/apex-jr-sport-1-1.svg",
+        "alt": "Junior Sport Runner in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-jr-sport-1-2.svg",
+        "alt": "Junior Sport Runner in Black, angle view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-jr-sport-2-1.svg",
+        "alt": "Junior Sport Runner in Navy, side view — placeholder image",
+        "color": "Navy"
+      },
+      {
+        "src": "/images/products/apex-jr-sport-2-2.svg",
+        "alt": "Junior Sport Runner in Navy, angle view — placeholder image",
+        "color": "Navy"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-033-1-28",
+        "color": "Black",
+        "size": "28",
+        "stock": 5
+      },
+      {
+        "sku": "APX-033-1-29",
+        "color": "Black",
+        "size": "29",
+        "stock": 8
+      },
+      {
+        "sku": "APX-033-1-30",
+        "color": "Black",
+        "size": "30",
+        "stock": 6
+      },
+      {
+        "sku": "APX-033-1-31",
+        "color": "Black",
+        "size": "31",
+        "stock": 9
+      },
+      {
+        "sku": "APX-033-1-32",
+        "color": "Black",
+        "size": "32",
+        "stock": 0
+      },
+      {
+        "sku": "APX-033-1-33",
+        "color": "Black",
+        "size": "33",
+        "stock": 10
+      },
+      {
+        "sku": "APX-033-1-34",
+        "color": "Black",
+        "size": "34",
+        "stock": 4
+      },
+      {
+        "sku": "APX-033-2-28",
+        "color": "Navy",
+        "size": "28",
+        "stock": 3
+      },
+      {
+        "sku": "APX-033-2-29",
+        "color": "Navy",
+        "size": "29",
+        "stock": 6
+      },
+      {
+        "sku": "APX-033-2-30",
+        "color": "Navy",
+        "size": "30",
+        "stock": 4
+      },
+      {
+        "sku": "APX-033-2-31",
+        "color": "Navy",
+        "size": "31",
+        "stock": 7
+      },
+      {
+        "sku": "APX-033-2-32",
+        "color": "Navy",
+        "size": "32",
+        "stock": 5
+      },
+      {
+        "sku": "APX-033-2-33",
+        "color": "Navy",
+        "size": "33",
+        "stock": 8
+      },
+      {
+        "sku": "APX-033-2-34",
+        "color": "Navy",
+        "size": "34",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-30T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_034",
+    "slug": "apex-jr-skate",
+    "title": "Junior Skate Low",
+    "description": "Durable skate-style sneaker with a reinforced toe.",
+    "gender": "Juniors",
+    "category": "Boys",
+    "fit": "Wide",
+    "season": "All Season",
+    "price": 3790,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-jr-skate-1-1.svg",
+        "alt": "Junior Skate Low in White, side view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-jr-skate-1-2.svg",
+        "alt": "Junior Skate Low in White, angle view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-jr-skate-2-1.svg",
+        "alt": "Junior Skate Low in Charcoal, side view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-jr-skate-2-2.svg",
+        "alt": "Junior Skate Low in Charcoal, angle view — placeholder image",
+        "color": "Charcoal"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-034-1-28",
+        "color": "White",
+        "size": "28",
+        "stock": 5
+      },
+      {
+        "sku": "APX-034-1-29",
+        "color": "White",
+        "size": "29",
+        "stock": 3
+      },
+      {
+        "sku": "APX-034-1-30",
+        "color": "White",
+        "size": "30",
+        "stock": 6
+      },
+      {
+        "sku": "APX-034-1-31",
+        "color": "White",
+        "size": "31",
+        "stock": 4
+      },
+      {
+        "sku": "APX-034-1-32",
+        "color": "White",
+        "size": "32",
+        "stock": 7
+      },
+      {
+        "sku": "APX-034-1-33",
+        "color": "White",
+        "size": "33",
+        "stock": 5
+      },
+      {
+        "sku": "APX-034-1-34",
+        "color": "White",
+        "size": "34",
+        "stock": 8
+      },
+      {
+        "sku": "APX-034-2-28",
+        "color": "Charcoal",
+        "size": "28",
+        "stock": 0
+      },
+      {
+        "sku": "APX-034-2-29",
+        "color": "Charcoal",
+        "size": "29",
+        "stock": 10
+      },
+      {
+        "sku": "APX-034-2-30",
+        "color": "Charcoal",
+        "size": "30",
+        "stock": 4
+      },
+      {
+        "sku": "APX-034-2-31",
+        "color": "Charcoal",
+        "size": "31",
+        "stock": 11
+      },
+      {
+        "sku": "APX-034-2-32",
+        "color": "Charcoal",
+        "size": "32",
+        "stock": 5
+      },
+      {
+        "sku": "APX-034-2-33",
+        "color": "Charcoal",
+        "size": "33",
+        "stock": 3
+      },
+      {
+        "sku": "APX-034-2-34",
+        "color": "Charcoal",
+        "size": "34",
+        "stock": 6
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-29T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_035",
+    "slug": "apex-jr-ballerina",
+    "title": "Junior Ballerina Flat",
+    "description": "Easy slip-on flat with a soft flexible sole.",
+    "gender": "Juniors",
+    "category": "Girls",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 2990,
+    "compareAtPrice": 3990,
+    "images": [
+      {
+        "src": "/images/products/apex-jr-ballerina-1-1.svg",
+        "alt": "Junior Ballerina Flat in Cream, side view — placeholder image",
+        "color": "Cream"
+      },
+      {
+        "src": "/images/products/apex-jr-ballerina-1-2.svg",
+        "alt": "Junior Ballerina Flat in Cream, angle view — placeholder image",
+        "color": "Cream"
+      },
+      {
+        "src": "/images/products/apex-jr-ballerina-2-1.svg",
+        "alt": "Junior Ballerina Flat in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-jr-ballerina-2-2.svg",
+        "alt": "Junior Ballerina Flat in Black, angle view — placeholder image",
+        "color": "Black"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-035-1-28",
+        "color": "Cream",
+        "size": "28",
+        "stock": 9
+      },
+      {
+        "sku": "APX-035-1-29",
+        "color": "Cream",
+        "size": "29",
+        "stock": 0
+      },
+      {
+        "sku": "APX-035-1-30",
+        "color": "Cream",
+        "size": "30",
+        "stock": 10
+      },
+      {
+        "sku": "APX-035-1-31",
+        "color": "Cream",
+        "size": "31",
+        "stock": 4
+      },
+      {
+        "sku": "APX-035-1-32",
+        "color": "Cream",
+        "size": "32",
+        "stock": 11
+      },
+      {
+        "sku": "APX-035-1-33",
+        "color": "Cream",
+        "size": "33",
+        "stock": 5
+      },
+      {
+        "sku": "APX-035-1-34",
+        "color": "Cream",
+        "size": "34",
+        "stock": 3
+      },
+      {
+        "sku": "APX-035-2-28",
+        "color": "Black",
+        "size": "28",
+        "stock": 7
+      },
+      {
+        "sku": "APX-035-2-29",
+        "color": "Black",
+        "size": "29",
+        "stock": 5
+      },
+      {
+        "sku": "APX-035-2-30",
+        "color": "Black",
+        "size": "30",
+        "stock": 8
+      },
+      {
+        "sku": "APX-035-2-31",
+        "color": "Black",
+        "size": "31",
+        "stock": 6
+      },
+      {
+        "sku": "APX-035-2-32",
+        "color": "Black",
+        "size": "32",
+        "stock": 9
+      },
+      {
+        "sku": "APX-035-2-33",
+        "color": "Black",
+        "size": "33",
+        "stock": 0
+      },
+      {
+        "sku": "APX-035-2-34",
+        "color": "Black",
+        "size": "34",
+        "stock": 10
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-28T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_036",
+    "slug": "apex-jr-glitter",
+    "title": "Junior Court Sneaker",
+    "description": "Cushioned court sneaker for everyday play.",
+    "gender": "Juniors",
+    "category": "Girls",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 3590,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-jr-glitter-1-1.svg",
+        "alt": "Junior Court Sneaker in White, side view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-jr-glitter-1-2.svg",
+        "alt": "Junior Court Sneaker in White, angle view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-jr-glitter-2-1.svg",
+        "alt": "Junior Court Sneaker in Stone, side view — placeholder image",
+        "color": "Stone"
+      },
+      {
+        "src": "/images/products/apex-jr-glitter-2-2.svg",
+        "alt": "Junior Court Sneaker in Stone, angle view — placeholder image",
+        "color": "Stone"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-036-1-28",
+        "color": "White",
+        "size": "28",
+        "stock": 4
+      },
+      {
+        "sku": "APX-036-1-29",
+        "color": "White",
+        "size": "29",
+        "stock": 7
+      },
+      {
+        "sku": "APX-036-1-30",
+        "color": "White",
+        "size": "30",
+        "stock": 5
+      },
+      {
+        "sku": "APX-036-1-31",
+        "color": "White",
+        "size": "31",
+        "stock": 8
+      },
+      {
+        "sku": "APX-036-1-32",
+        "color": "White",
+        "size": "32",
+        "stock": 6
+      },
+      {
+        "sku": "APX-036-1-33",
+        "color": "White",
+        "size": "33",
+        "stock": 9
+      },
+      {
+        "sku": "APX-036-1-34",
+        "color": "White",
+        "size": "34",
+        "stock": 0
+      },
+      {
+        "sku": "APX-036-2-28",
+        "color": "Stone",
+        "size": "28",
+        "stock": 11
+      },
+      {
+        "sku": "APX-036-2-29",
+        "color": "Stone",
+        "size": "29",
+        "stock": 5
+      },
+      {
+        "sku": "APX-036-2-30",
+        "color": "Stone",
+        "size": "30",
+        "stock": 3
+      },
+      {
+        "sku": "APX-036-2-31",
+        "color": "Stone",
+        "size": "31",
+        "stock": 6
+      },
+      {
+        "sku": "APX-036-2-32",
+        "color": "Stone",
+        "size": "32",
+        "stock": 4
+      },
+      {
+        "sku": "APX-036-2-33",
+        "color": "Stone",
+        "size": "33",
+        "stock": 7
+      },
+      {
+        "sku": "APX-036-2-34",
+        "color": "Stone",
+        "size": "34",
+        "stock": 5
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-27T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_037",
+    "slug": "apex-jr-first-step",
+    "title": "First Step Softie",
+    "description": "Flexible first-walker shoe with a wide toe box.",
+    "gender": "Juniors",
+    "category": "Toddlers",
+    "fit": "Wide",
+    "season": "All Season",
+    "price": 2290,
+    "compareAtPrice": 2990,
+    "images": [
+      {
+        "src": "/images/products/apex-jr-first-step-1-1.svg",
+        "alt": "First Step Softie in Sand, side view — placeholder image",
+        "color": "Sand"
+      },
+      {
+        "src": "/images/products/apex-jr-first-step-1-2.svg",
+        "alt": "First Step Softie in Sand, angle view — placeholder image",
+        "color": "Sand"
+      },
+      {
+        "src": "/images/products/apex-jr-first-step-2-1.svg",
+        "alt": "First Step Softie in Cream, side view — placeholder image",
+        "color": "Cream"
+      },
+      {
+        "src": "/images/products/apex-jr-first-step-2-2.svg",
+        "alt": "First Step Softie in Cream, angle view — placeholder image",
+        "color": "Cream"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-037-1-22",
+        "color": "Sand",
+        "size": "22",
+        "stock": 4
+      },
+      {
+        "sku": "APX-037-1-23",
+        "color": "Sand",
+        "size": "23",
+        "stock": 11
+      },
+      {
+        "sku": "APX-037-1-24",
+        "color": "Sand",
+        "size": "24",
+        "stock": 5
+      },
+      {
+        "sku": "APX-037-1-25",
+        "color": "Sand",
+        "size": "25",
+        "stock": 3
+      },
+      {
+        "sku": "APX-037-1-26",
+        "color": "Sand",
+        "size": "26",
+        "stock": 6
+      },
+      {
+        "sku": "APX-037-1-27",
+        "color": "Sand",
+        "size": "27",
+        "stock": 4
+      },
+      {
+        "sku": "APX-037-2-22",
+        "color": "Cream",
+        "size": "22",
+        "stock": 6
+      },
+      {
+        "sku": "APX-037-2-23",
+        "color": "Cream",
+        "size": "23",
+        "stock": 9
+      },
+      {
+        "sku": "APX-037-2-24",
+        "color": "Cream",
+        "size": "24",
+        "stock": 0
+      },
+      {
+        "sku": "APX-037-2-25",
+        "color": "Cream",
+        "size": "25",
+        "stock": 10
+      },
+      {
+        "sku": "APX-037-2-26",
+        "color": "Cream",
+        "size": "26",
+        "stock": 4
+      },
+      {
+        "sku": "APX-037-2-27",
+        "color": "Cream",
+        "size": "27",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-26T00:00:00.000Z",
+    "bestSellerRank": 37
+  },
+  {
+    "id": "prod_038",
+    "slug": "apex-jr-toddler-sport",
+    "title": "Toddler Sport Velcro",
+    "description": "Easy velcro closure trainer for toddlers.",
+    "gender": "Juniors",
+    "category": "Toddlers",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 2490,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-jr-toddler-sport-1-1.svg",
+        "alt": "Toddler Sport Velcro in Navy, side view — placeholder image",
+        "color": "Navy"
+      },
+      {
+        "src": "/images/products/apex-jr-toddler-sport-1-2.svg",
+        "alt": "Toddler Sport Velcro in Navy, angle view — placeholder image",
+        "color": "Navy"
+      },
+      {
+        "src": "/images/products/apex-jr-toddler-sport-2-1.svg",
+        "alt": "Toddler Sport Velcro in Grey, side view — placeholder image",
+        "color": "Grey"
+      },
+      {
+        "src": "/images/products/apex-jr-toddler-sport-2-2.svg",
+        "alt": "Toddler Sport Velcro in Grey, angle view — placeholder image",
+        "color": "Grey"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-038-1-22",
+        "color": "Navy",
+        "size": "22",
+        "stock": 8
+      },
+      {
+        "sku": "APX-038-1-23",
+        "color": "Navy",
+        "size": "23",
+        "stock": 6
+      },
+      {
+        "sku": "APX-038-1-24",
+        "color": "Navy",
+        "size": "24",
+        "stock": 9
+      },
+      {
+        "sku": "APX-038-1-25",
+        "color": "Navy",
+        "size": "25",
+        "stock": 0
+      },
+      {
+        "sku": "APX-038-1-26",
+        "color": "Navy",
+        "size": "26",
+        "stock": 10
+      },
+      {
+        "sku": "APX-038-1-27",
+        "color": "Navy",
+        "size": "27",
+        "stock": 4
+      },
+      {
+        "sku": "APX-038-2-22",
+        "color": "Grey",
+        "size": "22",
+        "stock": 6
+      },
+      {
+        "sku": "APX-038-2-23",
+        "color": "Grey",
+        "size": "23",
+        "stock": 4
+      },
+      {
+        "sku": "APX-038-2-24",
+        "color": "Grey",
+        "size": "24",
+        "stock": 7
+      },
+      {
+        "sku": "APX-038-2-25",
+        "color": "Grey",
+        "size": "25",
+        "stock": 5
+      },
+      {
+        "sku": "APX-038-2-26",
+        "color": "Grey",
+        "size": "26",
+        "stock": 8
+      },
+      {
+        "sku": "APX-038-2-27",
+        "color": "Grey",
+        "size": "27",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-25T00:00:00.000Z",
+    "bestSellerRank": 38
+  },
+  {
+    "id": "prod_039",
+    "slug": "apex-jr-school-oxford",
+    "title": "School Oxford",
+    "description": "Machine-washable-look school shoe with a sturdy sole.",
+    "gender": "Juniors",
+    "category": "School Shoes",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 3290,
+    "compareAtPrice": 4190,
+    "images": [
+      {
+        "src": "/images/products/apex-jr-school-oxford-1-1.svg",
+        "alt": "School Oxford in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-jr-school-oxford-1-2.svg",
+        "alt": "School Oxford in Black, angle view — placeholder image",
+        "color": "Black"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-039-1-28",
+        "color": "Black",
+        "size": "28",
+        "stock": 3
+      },
+      {
+        "sku": "APX-039-1-29",
+        "color": "Black",
+        "size": "29",
+        "stock": 6
+      },
+      {
+        "sku": "APX-039-1-30",
+        "color": "Black",
+        "size": "30",
+        "stock": 4
+      },
+      {
+        "sku": "APX-039-1-31",
+        "color": "Black",
+        "size": "31",
+        "stock": 7
+      },
+      {
+        "sku": "APX-039-1-32",
+        "color": "Black",
+        "size": "32",
+        "stock": 5
+      },
+      {
+        "sku": "APX-039-1-33",
+        "color": "Black",
+        "size": "33",
+        "stock": 8
+      },
+      {
+        "sku": "APX-039-1-34",
+        "color": "Black",
+        "size": "34",
+        "stock": 6
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-24T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_040",
+    "slug": "apex-jr-school-loafer",
+    "title": "School Loafer",
+    "description": "Slip-on school loafer with a cushioned footbed.",
+    "gender": "Juniors",
+    "category": "School Shoes",
+    "fit": "Wide",
+    "season": "All Season",
+    "price": 3190,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-jr-school-loafer-1-1.svg",
+        "alt": "School Loafer in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-jr-school-loafer-1-2.svg",
+        "alt": "School Loafer in Black, angle view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-jr-school-loafer-2-1.svg",
+        "alt": "School Loafer in Espresso, side view — placeholder image",
+        "color": "Espresso"
+      },
+      {
+        "src": "/images/products/apex-jr-school-loafer-2-2.svg",
+        "alt": "School Loafer in Espresso, angle view — placeholder image",
+        "color": "Espresso"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-040-1-28",
+        "color": "Black",
+        "size": "28",
+        "stock": 0
+      },
+      {
+        "sku": "APX-040-1-29",
+        "color": "Black",
+        "size": "29",
+        "stock": 10
+      },
+      {
+        "sku": "APX-040-1-30",
+        "color": "Black",
+        "size": "30",
+        "stock": 4
+      },
+      {
+        "sku": "APX-040-1-31",
+        "color": "Black",
+        "size": "31",
+        "stock": 11
+      },
+      {
+        "sku": "APX-040-1-32",
+        "color": "Black",
+        "size": "32",
+        "stock": 5
+      },
+      {
+        "sku": "APX-040-1-33",
+        "color": "Black",
+        "size": "33",
+        "stock": 3
+      },
+      {
+        "sku": "APX-040-1-34",
+        "color": "Black",
+        "size": "34",
+        "stock": 6
+      },
+      {
+        "sku": "APX-040-2-28",
+        "color": "Espresso",
+        "size": "28",
+        "stock": 5
+      },
+      {
+        "sku": "APX-040-2-29",
+        "color": "Espresso",
+        "size": "29",
+        "stock": 8
+      },
+      {
+        "sku": "APX-040-2-30",
+        "color": "Espresso",
+        "size": "30",
+        "stock": 6
+      },
+      {
+        "sku": "APX-040-2-31",
+        "color": "Espresso",
+        "size": "31",
+        "stock": 9
+      },
+      {
+        "sku": "APX-040-2-32",
+        "color": "Espresso",
+        "size": "32",
+        "stock": 0
+      },
+      {
+        "sku": "APX-040-2-33",
+        "color": "Espresso",
+        "size": "33",
+        "stock": 10
+      },
+      {
+        "sku": "APX-040-2-34",
+        "color": "Espresso",
+        "size": "34",
+        "stock": 4
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-23T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_041",
+    "slug": "apex-jr-sneaker-low",
+    "title": "Junior Everyday Sneaker",
+    "description": "Classic low-top sneaker with lace and velcro option.",
+    "gender": "Juniors",
+    "category": "Sneakers",
+    "fit": "Regular",
+    "season": "Summer",
+    "price": 3390,
+    "compareAtPrice": 4290,
+    "images": [
+      {
+        "src": "/images/products/apex-jr-sneaker-low-1-1.svg",
+        "alt": "Junior Everyday Sneaker in White, side view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-jr-sneaker-low-1-2.svg",
+        "alt": "Junior Everyday Sneaker in White, angle view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-jr-sneaker-low-2-1.svg",
+        "alt": "Junior Everyday Sneaker in Olive, side view — placeholder image",
+        "color": "Olive"
+      },
+      {
+        "src": "/images/products/apex-jr-sneaker-low-2-2.svg",
+        "alt": "Junior Everyday Sneaker in Olive, angle view — placeholder image",
+        "color": "Olive"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-041-1-28",
+        "color": "White",
+        "size": "28",
+        "stock": 7
+      },
+      {
+        "sku": "APX-041-1-29",
+        "color": "White",
+        "size": "29",
+        "stock": 5
+      },
+      {
+        "sku": "APX-041-1-30",
+        "color": "White",
+        "size": "30",
+        "stock": 8
+      },
+      {
+        "sku": "APX-041-1-31",
+        "color": "White",
+        "size": "31",
+        "stock": 6
+      },
+      {
+        "sku": "APX-041-1-32",
+        "color": "White",
+        "size": "32",
+        "stock": 9
+      },
+      {
+        "sku": "APX-041-1-33",
+        "color": "White",
+        "size": "33",
+        "stock": 0
+      },
+      {
+        "sku": "APX-041-1-34",
+        "color": "White",
+        "size": "34",
+        "stock": 10
+      },
+      {
+        "sku": "APX-041-2-28",
+        "color": "Olive",
+        "size": "28",
+        "stock": 5
+      },
+      {
+        "sku": "APX-041-2-29",
+        "color": "Olive",
+        "size": "29",
+        "stock": 3
+      },
+      {
+        "sku": "APX-041-2-30",
+        "color": "Olive",
+        "size": "30",
+        "stock": 6
+      },
+      {
+        "sku": "APX-041-2-31",
+        "color": "Olive",
+        "size": "31",
+        "stock": 4
+      },
+      {
+        "sku": "APX-041-2-32",
+        "color": "Olive",
+        "size": "32",
+        "stock": 7
+      },
+      {
+        "sku": "APX-041-2-33",
+        "color": "Olive",
+        "size": "33",
+        "stock": 5
+      },
+      {
+        "sku": "APX-041-2-34",
+        "color": "Olive",
+        "size": "34",
+        "stock": 8
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-22T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_042",
+    "slug": "apex-jr-sneaker-high",
+    "title": "Junior High-Top",
+    "description": "Padded high-top sneaker for cooler days.",
+    "gender": "Juniors",
+    "category": "Sneakers",
+    "fit": "Wide",
+    "season": "Winter",
+    "price": 3890,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-jr-sneaker-high-1-1.svg",
+        "alt": "Junior High-Top in Charcoal, side view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-jr-sneaker-high-1-2.svg",
+        "alt": "Junior High-Top in Charcoal, angle view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-jr-sneaker-high-2-1.svg",
+        "alt": "Junior High-Top in Burgundy, side view — placeholder image",
+        "color": "Burgundy"
+      },
+      {
+        "src": "/images/products/apex-jr-sneaker-high-2-2.svg",
+        "alt": "Junior High-Top in Burgundy, angle view — placeholder image",
+        "color": "Burgundy"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-042-1-28",
+        "color": "Charcoal",
+        "size": "28",
+        "stock": 11
+      },
+      {
+        "sku": "APX-042-1-29",
+        "color": "Charcoal",
+        "size": "29",
+        "stock": 5
+      },
+      {
+        "sku": "APX-042-1-30",
+        "color": "Charcoal",
+        "size": "30",
+        "stock": 3
+      },
+      {
+        "sku": "APX-042-1-31",
+        "color": "Charcoal",
+        "size": "31",
+        "stock": 6
+      },
+      {
+        "sku": "APX-042-1-32",
+        "color": "Charcoal",
+        "size": "32",
+        "stock": 4
+      },
+      {
+        "sku": "APX-042-1-33",
+        "color": "Charcoal",
+        "size": "33",
+        "stock": 7
+      },
+      {
+        "sku": "APX-042-1-34",
+        "color": "Charcoal",
+        "size": "34",
+        "stock": 5
+      },
+      {
+        "sku": "APX-042-2-28",
+        "color": "Burgundy",
+        "size": "28",
+        "stock": 9
+      },
+      {
+        "sku": "APX-042-2-29",
+        "color": "Burgundy",
+        "size": "29",
+        "stock": 0
+      },
+      {
+        "sku": "APX-042-2-30",
+        "color": "Burgundy",
+        "size": "30",
+        "stock": 10
+      },
+      {
+        "sku": "APX-042-2-31",
+        "color": "Burgundy",
+        "size": "31",
+        "stock": 4
+      },
+      {
+        "sku": "APX-042-2-32",
+        "color": "Burgundy",
+        "size": "32",
+        "stock": 11
+      },
+      {
+        "sku": "APX-042-2-33",
+        "color": "Burgundy",
+        "size": "33",
+        "stock": 5
+      },
+      {
+        "sku": "APX-042-2-34",
+        "color": "Burgundy",
+        "size": "34",
+        "stock": 3
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-21T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_043",
+    "slug": "apex-jr-sandal",
+    "title": "Junior Sport Sandal",
+    "description": "Adjustable two-strap sandal with a grippy outsole.",
+    "gender": "Juniors",
+    "category": "Sandals",
+    "fit": "Regular",
+    "season": "Summer",
+    "price": 2190,
+    "compareAtPrice": 2790,
+    "images": [
+      {
+        "src": "/images/products/apex-jr-sandal-1-1.svg",
+        "alt": "Junior Sport Sandal in Olive, side view — placeholder image",
+        "color": "Olive"
+      },
+      {
+        "src": "/images/products/apex-jr-sandal-1-2.svg",
+        "alt": "Junior Sport Sandal in Olive, angle view — placeholder image",
+        "color": "Olive"
+      },
+      {
+        "src": "/images/products/apex-jr-sandal-2-1.svg",
+        "alt": "Junior Sport Sandal in Sand, side view — placeholder image",
+        "color": "Sand"
+      },
+      {
+        "src": "/images/products/apex-jr-sandal-2-2.svg",
+        "alt": "Junior Sport Sandal in Sand, angle view — placeholder image",
+        "color": "Sand"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-043-1-28",
+        "color": "Olive",
+        "size": "28",
+        "stock": 6
+      },
+      {
+        "sku": "APX-043-1-29",
+        "color": "Olive",
+        "size": "29",
+        "stock": 9
+      },
+      {
+        "sku": "APX-043-1-30",
+        "color": "Olive",
+        "size": "30",
+        "stock": 0
+      },
+      {
+        "sku": "APX-043-1-31",
+        "color": "Olive",
+        "size": "31",
+        "stock": 10
+      },
+      {
+        "sku": "APX-043-1-32",
+        "color": "Olive",
+        "size": "32",
+        "stock": 4
+      },
+      {
+        "sku": "APX-043-1-33",
+        "color": "Olive",
+        "size": "33",
+        "stock": 11
+      },
+      {
+        "sku": "APX-043-1-34",
+        "color": "Olive",
+        "size": "34",
+        "stock": 5
+      },
+      {
+        "sku": "APX-043-2-28",
+        "color": "Sand",
+        "size": "28",
+        "stock": 4
+      },
+      {
+        "sku": "APX-043-2-29",
+        "color": "Sand",
+        "size": "29",
+        "stock": 7
+      },
+      {
+        "sku": "APX-043-2-30",
+        "color": "Sand",
+        "size": "30",
+        "stock": 5
+      },
+      {
+        "sku": "APX-043-2-31",
+        "color": "Sand",
+        "size": "31",
+        "stock": 8
+      },
+      {
+        "sku": "APX-043-2-32",
+        "color": "Sand",
+        "size": "32",
+        "stock": 6
+      },
+      {
+        "sku": "APX-043-2-33",
+        "color": "Sand",
+        "size": "33",
+        "stock": 9
+      },
+      {
+        "sku": "APX-043-2-34",
+        "color": "Sand",
+        "size": "34",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_044",
+    "slug": "apex-jr-slide",
+    "title": "Junior Pool Slide",
+    "description": "Quick-dry slide for pool and beach days.",
+    "gender": "Juniors",
+    "category": "Sandals",
+    "fit": "Wide",
+    "season": "Summer",
+    "price": 1790,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-jr-slide-1-1.svg",
+        "alt": "Junior Pool Slide in Navy, side view — placeholder image",
+        "color": "Navy"
+      },
+      {
+        "src": "/images/products/apex-jr-slide-1-2.svg",
+        "alt": "Junior Pool Slide in Navy, angle view — placeholder image",
+        "color": "Navy"
+      },
+      {
+        "src": "/images/products/apex-jr-slide-2-1.svg",
+        "alt": "Junior Pool Slide in Grey, side view — placeholder image",
+        "color": "Grey"
+      },
+      {
+        "src": "/images/products/apex-jr-slide-2-2.svg",
+        "alt": "Junior Pool Slide in Grey, angle view — placeholder image",
+        "color": "Grey"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-044-1-28",
+        "color": "Navy",
+        "size": "28",
+        "stock": 6
+      },
+      {
+        "sku": "APX-044-1-29",
+        "color": "Navy",
+        "size": "29",
+        "stock": 4
+      },
+      {
+        "sku": "APX-044-1-30",
+        "color": "Navy",
+        "size": "30",
+        "stock": 7
+      },
+      {
+        "sku": "APX-044-1-31",
+        "color": "Navy",
+        "size": "31",
+        "stock": 5
+      },
+      {
+        "sku": "APX-044-1-32",
+        "color": "Navy",
+        "size": "32",
+        "stock": 8
+      },
+      {
+        "sku": "APX-044-1-33",
+        "color": "Navy",
+        "size": "33",
+        "stock": 6
+      },
+      {
+        "sku": "APX-044-1-34",
+        "color": "Navy",
+        "size": "34",
+        "stock": 9
+      },
+      {
+        "sku": "APX-044-2-28",
+        "color": "Grey",
+        "size": "28",
+        "stock": 4
+      },
+      {
+        "sku": "APX-044-2-29",
+        "color": "Grey",
+        "size": "29",
+        "stock": 11
+      },
+      {
+        "sku": "APX-044-2-30",
+        "color": "Grey",
+        "size": "30",
+        "stock": 5
+      },
+      {
+        "sku": "APX-044-2-31",
+        "color": "Grey",
+        "size": "31",
+        "stock": 3
+      },
+      {
+        "sku": "APX-044-2-32",
+        "color": "Grey",
+        "size": "32",
+        "stock": 6
+      },
+      {
+        "sku": "APX-044-2-33",
+        "color": "Grey",
+        "size": "33",
+        "stock": 4
+      },
+      {
+        "sku": "APX-044-2-34",
+        "color": "Grey",
+        "size": "34",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-19T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_045",
+    "slug": "apex-essential-socks",
+    "title": "Essential Crew Socks (3 Pack)",
+    "description": "Three pairs of breathable cotton-rich crew socks.",
+    "gender": "Unisex",
+    "category": "Socks",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 990,
+    "compareAtPrice": 1290,
+    "images": [
+      {
+        "src": "/images/products/apex-essential-socks-1-1.svg",
+        "alt": "Essential Crew Socks (3 Pack) in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-essential-socks-1-2.svg",
+        "alt": "Essential Crew Socks (3 Pack) in Black, angle view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-essential-socks-2-1.svg",
+        "alt": "Essential Crew Socks (3 Pack) in White, side view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-essential-socks-2-2.svg",
+        "alt": "Essential Crew Socks (3 Pack) in White, angle view — placeholder image",
+        "color": "White"
+      },
+      {
+        "src": "/images/products/apex-essential-socks-3-1.svg",
+        "alt": "Essential Crew Socks (3 Pack) in Grey, side view — placeholder image",
+        "color": "Grey"
+      },
+      {
+        "src": "/images/products/apex-essential-socks-3-2.svg",
+        "alt": "Essential Crew Socks (3 Pack) in Grey, angle view — placeholder image",
+        "color": "Grey"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-045-1-FreeSize",
+        "color": "Black",
+        "size": "Free Size",
+        "stock": 10
+      },
+      {
+        "sku": "APX-045-2-FreeSize",
+        "color": "White",
+        "size": "Free Size",
+        "stock": 8
+      },
+      {
+        "sku": "APX-045-3-FreeSize",
+        "color": "Grey",
+        "size": "Free Size",
+        "stock": 6
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-18T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_046",
+    "slug": "apex-shoe-care-kit",
+    "title": "Shoe Care Kit",
+    "description": "Cleaning brush, neutral cream and microfibre cloth.",
+    "gender": "Unisex",
+    "category": "Shoe Care",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 1490,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-shoe-care-kit-1-1.svg",
+        "alt": "Shoe Care Kit in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-shoe-care-kit-1-2.svg",
+        "alt": "Shoe Care Kit in Black, angle view — placeholder image",
+        "color": "Black"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-046-1-FreeSize",
+        "color": "Black",
+        "size": "Free Size",
+        "stock": 5
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-17T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_047",
+    "slug": "apex-leather-belt",
+    "title": "Everyday Leather Belt",
+    "description": "Full-grain-look belt with a brushed metal buckle.",
+    "gender": "Unisex",
+    "category": "Belts",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 1990,
+    "compareAtPrice": 2490,
+    "images": [
+      {
+        "src": "/images/products/apex-leather-belt-1-1.svg",
+        "alt": "Everyday Leather Belt in Black, side view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-leather-belt-1-2.svg",
+        "alt": "Everyday Leather Belt in Black, angle view — placeholder image",
+        "color": "Black"
+      },
+      {
+        "src": "/images/products/apex-leather-belt-2-1.svg",
+        "alt": "Everyday Leather Belt in Espresso, side view — placeholder image",
+        "color": "Espresso"
+      },
+      {
+        "src": "/images/products/apex-leather-belt-2-2.svg",
+        "alt": "Everyday Leather Belt in Espresso, angle view — placeholder image",
+        "color": "Espresso"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-047-1-FreeSize",
+        "color": "Black",
+        "size": "Free Size",
+        "stock": 5
+      },
+      {
+        "sku": "APX-047-2-FreeSize",
+        "color": "Espresso",
+        "size": "Free Size",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-16T00:00:00.000Z",
+    "bestSellerRank": null
+  },
+  {
+    "id": "prod_048",
+    "slug": "apex-weekender-bag",
+    "title": "Weekender Duffle",
+    "description": "Structured carryall with a padded shoulder strap.",
+    "gender": "Unisex",
+    "category": "Bags",
+    "fit": "Regular",
+    "season": "All Season",
+    "price": 4990,
+    "compareAtPrice": null,
+    "images": [
+      {
+        "src": "/images/products/apex-weekender-bag-1-1.svg",
+        "alt": "Weekender Duffle in Charcoal, side view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-weekender-bag-1-2.svg",
+        "alt": "Weekender Duffle in Charcoal, angle view — placeholder image",
+        "color": "Charcoal"
+      },
+      {
+        "src": "/images/products/apex-weekender-bag-2-1.svg",
+        "alt": "Weekender Duffle in Tan, side view — placeholder image",
+        "color": "Tan"
+      },
+      {
+        "src": "/images/products/apex-weekender-bag-2-2.svg",
+        "alt": "Weekender Duffle in Tan, angle view — placeholder image",
+        "color": "Tan"
+      }
+    ],
+    "variants": [
+      {
+        "sku": "APX-048-1-FreeSize",
+        "color": "Charcoal",
+        "size": "Free Size",
+        "stock": 9
+      },
+      {
+        "sku": "APX-048-2-FreeSize",
+        "color": "Tan",
+        "size": "Free Size",
+        "stock": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-15T00:00:00.000Z",
+    "bestSellerRank": null
+  }
+]

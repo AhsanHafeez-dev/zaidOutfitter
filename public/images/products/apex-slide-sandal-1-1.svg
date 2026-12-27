@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-label="EVERYDAY SLIDE in Black — placeholder product image">
+  <rect width="600" height="900" fill="#F3F3F3"/>
+  <g opacity="0.16" stroke="#121212" stroke-width="1">
+    <path d="M0 0L600 900M600 0L0 900"/>
+  </g>
+  <text x="32" y="56" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#121212">APEX SHOES</text>
+  <text x="568" y="56" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2" fill="#606060">BLACK · VIEW 1</text>
+  <g >
+    <ellipse cx="300" cy="640" rx="215" ry="28" fill="#121212" opacity="0.08"/>
+    <path d="M90 575 C105 540 140 515 185 500 C225 475 245 415 280 392 C300 380 330 388 355 412 C385 440 420 470 470 485 C510 496 532 520 528 552 C526 572 510 585 485 588 L115 588 C98 588 88 584 90 575 Z" fill="#1A1A1A" stroke="#121212" stroke-width="2"/>
+    <path d="M90 572 C90 560 102 552 120 552 L510 552 C524 552 532 560 530 576 C528 590 512 598 488 598 L112 598 C96 598 88 590 90 572 Z" fill="#0B0B0B"/>
+    <path d="M112 598 L488 598 L488 608 L112 608 Z" fill="#5A5A5A"/>
+    <path d="M270 400 C290 420 310 448 326 478" fill="none" stroke="#F5F5F5" stroke-width="3" opacity="0.55"/>
+    <path d="M305 410 C325 430 345 458 360 484" fill="none" stroke="#F5F5F5" stroke-width="3" opacity="0.55"/>
+    <path d="M342 425 C360 445 378 468 392 488" fill="none" stroke="#F5F5F5" stroke-width="3" opacity="0.55"/>
+    <path d="M180 500 C220 486 255 480 290 480" fill="none" stroke="#F5F5F5" stroke-width="2" opacity="0.45"/>
+    <path d="M425 490 L470 500" fill="none" stroke="#F5F5F5" stroke-width="2" opacity="0.45"/>
+    <rect x="120" y="610" width="360" height="4" fill="#121212" opacity="0.12"/>
+  </g>
+  <line x1="32" y1="742" x2="568" y2="742" stroke="#121212" stroke-width="1"/>
+  <text x="32" y="782" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" letter-spacing="1" fill="#121212">EVERYDAY SLIDE</text>
+  <text x="32" y="814" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2" fill="#606060">PLACEHOLDER PRODUCT IMAGE — APEX-SLIDE-SANDAL</text>
+  <text x="32" y="858" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="2" fill="#606060">APEX SHOES · MOCK CATALOGUE</text>
+</svg>

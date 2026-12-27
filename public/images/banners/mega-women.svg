@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="720" viewBox="0 0 560 720" role="img" aria-label="WOMEN — placeholder campaign artwork">
+  <rect width="560" height="720" fill="#E8E8E8"/>
+  <g opacity="0.08" stroke="#121212" stroke-width="2"><path d="M0 0L560 720M560 0L0 720"/></g>
+  <circle cx="437" cy="360" r="179" fill="none" stroke="#121212" stroke-width="2" opacity="0.25"/>
+  <circle cx="437" cy="360" r="123" fill="#121212" opacity="0.08"/>
+  <text x="34" y="302" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" letter-spacing="4" fill="#121212">WOMEN</text>
+  <text x="34" y="396" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="3" fill="#606060">NEW IN · PLACEHOLDER ART</text>
+  <text x="34" y="648" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="2" fill="#606060">APEX SHOES · PLACEHOLDER CAMPAIGN ART</text>
+</svg>

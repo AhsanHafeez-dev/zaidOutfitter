@@ -1,0 +1,249 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum ProductStatus {
+  DRAFT
+  PUBLISHED
+}
+
+enum DiscountType {
+  PERCENT
+  FIXED
+}
+
+enum PaymentMethod {
+  NAYAPAY
+  COD
+}
+
+enum PaymentStatus {
+  AWAITING_VERIFICATION
+  VERIFIED
+  REJECTED
+  DUE_ON_DELIVERY
+  PAID
+}
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  SHIPPED
+  DELIVERED
+  CANCELLED
+}
+
+model Admin {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  createdAt    DateTime @default(now())
+
+  @@map("admins")
+}
+
+model Category {
+  id          String    @id @default(cuid())
+  name        String    @unique
+  slug        String    @unique
+  description String    @default("")
+  imageUrl    String    @default("")
+  sortOrder   Int       @default(0)
+  isVisible   Boolean   @default(true)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  products    Product[]
+
+  @@index([slug])
+  @@map("categories")
+}
+
+model Product {
+  id            String        @id @default(cuid())
+  categoryId    String
+  name          String
+  slug          String        @unique
+  description   String        @default("")
+  basePrice     Int
+  costPrice     Int           @default(0)
+  discountType  DiscountType?
+  discountValue Int?
+  discountStart DateTime?
+  discountEnd   DateTime?
+  status        ProductStatus @default(DRAFT)
+  deletedAt     DateTime?
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  category   Category       @relation(fields: [categoryId], references: [id])
+  images     ProductImage[]
+  variants   Variant[]
+  coupons    Coupon[]
+  orderItems OrderItem[]
+
+  @@index([categoryId])
+  @@index([slug])
+  @@index([status])
+  @@map("products")
+}
+
+model ProductImage {
+  id        String  @id @default(cuid())
+  productId String
+  url       String
+  sortOrder Int     @default(0)
+  isMain    Boolean @default(false)
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+  @@map("product_images")
+}
+
+model Variant {
+  id        String  @id @default(cuid())
+  productId String
+  color     String  @default("")
+  size      String  @default("")
+  price     Int?
+  costPrice Int?
+  imageUrl  String?
+  stock     Int     @default(0)
+  sku       String  @unique
+  isActive  Boolean @default(true)
+
+  product    Product     @relation(fields: [productId], references: [id], onDelete: Cascade)
+  orderItems OrderItem[]
+
+  @@index([productId])
+  @@index([sku])
+  @@map("variants")
+}
+
+model Coupon {
+  id         String       @id @default(cuid())
+  productId  String
+  code       String       @unique
+  type       DiscountType
+  value      Int
+  startsAt   DateTime?
+  expiresAt  DateTime?
+  usageLimit Int          @default(1)
+  usedCount  Int          @default(0)
+  isActive   Boolean      @default(true)
+  createdAt  DateTime     @default(now())
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  orders  Order[]
+
+  @@index([productId])
+  @@index([code])
+  @@map("coupons")
+}
+
+model Order {
+  id              String        @id @default(cuid())
+  trackingNumber  String        @unique
+  customerName    String
+  phone           String
+  email           String?
+  city            String
+  address         String
+  street          String
+  landmark        String        @default("")
+  paymentMethod   PaymentMethod
+  paymentStatus   PaymentStatus
+  status          OrderStatus   @default(PENDING)
+  subtotal        Int
+  productDiscount Int           @default(0)
+  couponId        String?
+  couponCode      String?
+  couponDiscount  Int           @default(0)
+  codSurcharge    Int           @default(0)
+  total           Int
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+
+  coupon        Coupon?              @relation(fields: [couponId], references: [id])
+  items         OrderItem[]
+  paymentProofs PaymentProof[]
+  statusHistory OrderStatusHistory[]
+
+  @@index([trackingNumber])
+  @@index([phone])
+  @@index([createdAt])
+  @@index([status])
+  @@map("orders")
+}
+
+model OrderItem {
+  id           String  @id @default(cuid())
+  orderId      String
+  productId    String?
+  variantId    String?
+  categoryId   String?
+  productName  String
+  categoryName String
+  color        String  @default("")
+  size         String  @default("")
+  imageUrl     String  @default("")
+  unitPrice    Int
+  unitDiscount Int     @default(0)
+  unitCost     Int     @default(0)
+  quantity     Int
+  lineTotal    Int
+
+  order   Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  product Product? @relation(fields: [productId], references: [id], onDelete: SetNull)
+  variant Variant? @relation(fields: [variantId], references: [id], onDelete: SetNull)
+
+  @@index([orderId])
+  @@index([categoryId])
+  @@index([productId])
+  @@map("order_items")
+}
+
+model PaymentProof {
+  id            String        @id @default(cuid())
+  orderId       String
+  fileKey       String
+  transactionId String?
+  status        PaymentStatus @default(AWAITING_VERIFICATION)
+  rejectReason  String?
+  uploadedAt    DateTime      @default(now())
+  reviewedAt    DateTime?
+
+  order Order @relation(fields: [orderId], references: [id], onDelete: Cascade)
+
+  @@index([orderId])
+  @@map("payment_proofs")
+}
+
+model OrderStatusHistory {
+  id        String      @id @default(cuid())
+  orderId   String
+  status    OrderStatus
+  note      String      @default("")
+  changedBy String      @default("system")
+  createdAt DateTime    @default(now())
+
+  order Order @relation(fields: [orderId], references: [id], onDelete: Cascade)
+
+  @@index([orderId])
+  @@map("order_status_history")
+}
+
+model Settings {
+  id            String @id @default("default")
+  nayapayNumber String @default("0317-0002289")
+  accountTitle  String @default("Apex Shoes")
+  codSurcharge  Int    @default(300)
+  homeCity      String @default("Karachi")
+
+  @@map("settings")
+}
