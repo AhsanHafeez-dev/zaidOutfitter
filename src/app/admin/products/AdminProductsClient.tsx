@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { Plus, Trash2, Pencil, ExternalLink, X, Search } from "lucide-react";
+import { Plus, Trash2, Pencil, ExternalLink, X, Search, Upload, Star } from "lucide-react";
 import { formatMoney } from "@/lib/format";
 
 type VariantRow = {
@@ -371,6 +371,16 @@ export default function AdminProductsClient({
   );
 }
 
+async function uploadProductImage(file: File): Promise<string> {
+  const fd = new FormData();
+  fd.set("file", file);
+  fd.set("folder", "products");
+  const res = await fetch("/api/admin/uploads", { method: "POST", body: fd });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data?.error?.message || "Image upload failed.");
+  return data.url as string;
+}
+
 function ProductModal({
   product,
   categories,
@@ -392,7 +402,9 @@ function ProductModal({
   const [discountType, setDiscountType] = useState<"" | "PERCENT" | "FIXED">(product?.discountType || "");
   const [discountValue, setDiscountValue] = useState(product?.discountValue != null ? String(product.discountValue) : "");
   const [status, setStatus] = useState<"DRAFT" | "PUBLISHED">(product?.status || "PUBLISHED");
-  const [imagesText, setImagesText] = useState((product?.images || []).map((i) => i.url).join("\n"));
+  const [images, setImages] = useState<ImageRow[]>(product?.images || []);
+  const [uploadingImages, setUploadingImages] = useState(false);
+  const [uploadingVariantIdx, setUploadingVariantIdx] = useState<number | null>(null);
   const [variants, setVariants] = useState<VariantRow[]>(
     product?.variants.length
       ? product.variants
@@ -400,6 +412,58 @@ function ProductModal({
   );
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  async function handleProductFiles(files: FileList | null) {
+    if (!files || files.length === 0) return;
+    setUploadingImages(true);
+    setError(null);
+    try {
+      const uploaded: ImageRow[] = [];
+      for (const file of Array.from(files)) {
+        const url = await uploadProductImage(file);
+        uploaded.push({ url, isMain: false });
+      }
+      setImages((prev) => {
+        const merged = [...prev, ...uploaded];
+        if (!merged.some((img) => img.isMain) && merged.length > 0) {
+          merged[0] = { ...merged[0], isMain: true };
+        }
+        return merged;
+      });
+    } catch (e: any) {
+      setError(e?.message || "Could not upload image(s).");
+    } finally {
+      setUploadingImages(false);
+    }
+  }
+
+  function setMainImage(idx: number) {
+    setImages((prev) => prev.map((img, i) => ({ ...img, isMain: i === idx })));
+  }
+
+  function removeImage(idx: number) {
+    setImages((prev) => {
+      const next = prev.filter((_, i) => i !== idx);
+      if (next.length > 0 && !next.some((img) => img.isMain)) {
+        next[0] = { ...next[0], isMain: true };
+      }
+      return next;
+    });
+  }
+
+  async function handleVariantFile(idx: number, file: File | undefined) {
+    if (!file) return;
+    setUploadingVariantIdx(idx);
+    setError(null);
+    try {
+      const url = await uploadProductImage(file);
+      updateVariant(idx, { imageUrl: url });
+    } catch (e: any) {
+      setError(e?.message || "Could not upload variant image.");
+    } finally {
+      setUploadingVariantIdx(null);
+    }
+  }
 
   function addVariant() {
     setVariants((prev) => [
@@ -414,13 +478,16 @@ function ProductModal({
 
   async function save(e: React.FormEvent) {
     e.preventDefault();
+    if (uploadingImages || uploadingVariantIdx !== null) {
+      setError("Please wait for image uploads to finish before saving.");
+      return;
+    }
     setSaving(true);
     setError(null);
-    const images = imagesText
-      .split("\n")
-      .map((s) => s.trim())
-      .filter(Boolean)
-      .map((url, idx) => ({ url, isMain: idx === 0 }));
+
+    const normalizedImages = images.length
+      ? images.map((img, idx) => ({ url: img.url, isMain: images.some((x) => x.isMain) ? img.isMain : idx === 0 }))
+      : [];
 
     const body = {
       name: name.trim(),
@@ -432,7 +499,7 @@ function ProductModal({
       discountType: discountType || null,
       discountValue: discountType ? Number(discountValue) || 0 : null,
       status,
-      images,
+      images: normalizedImages,
       variants: variants.map((v) => ({
         id: v.id,
         color: v.color.trim(),
@@ -464,7 +531,7 @@ function ProductModal({
 
   return (
     <div className="fixed inset-0 z-[210] bg-black/50 flex items-center justify-center p-4" role="dialog" aria-modal="true">
-      <div className="bg-white border border-line w-full max-w-[820px] max-h-[90vh] overflow-y-auto">
+      <div className="bg-white border border-line w-full max-w-[900px] max-h-[90vh] overflow-y-auto">
         <div className="p-4 border-b border-line flex items-center justify-between sticky top-0 bg-white z-10">
           <h2 className="text-[14px] font-bold uppercase tracking-[0.06em]">{isNew ? "New product" : `Edit: ${product!.name}`}</h2>
           <button type="button" onClick={onClose} aria-label="Close"><X size={18} /></button>
@@ -511,18 +578,112 @@ function ProductModal({
             <textarea rows={3} value={description} onChange={(e) => setDescription(e.target.value)} className="mt-1 w-full border border-line p-3 text-[13px] font-normal normal-case" />
           </label>
 
-          <label className="block text-[11px] font-semibold uppercase tracking-[0.08em]">Image URLs (one per line; first is main)
-            <textarea rows={3} value={imagesText} onChange={(e) => setImagesText(e.target.value)} className="mt-1 w-full border border-line p-3 text-[12px] font-mono font-normal normal-case" placeholder="/images/products/..." />
-          </label>
+          <div className="space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.08em]">Product Images ({images.length})</p>
+              <label className={`h-9 px-3 border border-ink bg-white text-[11px] font-semibold uppercase tracking-[0.06em] inline-flex items-center gap-1.5 cursor-pointer hover:bg-ink hover:text-white transition-colors ${uploadingImages ? "opacity-60 pointer-events-none" : ""}`}>
+                <Upload size={13} />
+                {uploadingImages ? "Uploading..." : "Upload image(s)"}
+                <input
+                  type="file"
+                  accept="image/jpeg,image/png,image/webp"
+                  multiple
+                  className="sr-only"
+                  onChange={(e) => {
+                    handleProductFiles(e.target.files);
+                    e.target.value = "";
+                  }}
+                />
+              </label>
+            </div>
+            <p className="text-[11px] text-muted">Images are uploaded directly to Cloudinary (JPG, PNG, or WebP, max 8 MB each). Click the star to choose the main image.</p>
+
+            {images.length === 0 ? (
+              <div className="border border-dashed border-line p-6 text-center text-[12px] text-muted">
+                No product images uploaded yet.
+              </div>
+            ) : (
+              <div className="grid grid-cols-3 sm:grid-cols-5 gap-3">
+                {images.map((img, idx) => (
+                  <div key={`${img.url}-${idx}`} className={`relative border bg-surface overflow-hidden group ${img.isMain ? "border-ink ring-1 ring-ink" : "border-line"}`}>
+                    <div className="aspect-[3/4]">
+                      <img src={img.url} alt={`Product image ${idx + 1}`} className="w-full h-full object-cover" />
+                    </div>
+                    {img.isMain && (
+                      <span className="absolute left-1 top-1 bg-ink text-white text-[9px] font-bold uppercase tracking-[0.06em] px-1.5 py-0.5">
+                        Main
+                      </span>
+                    )}
+                    <div className="absolute right-1 top-1 flex gap-1">
+                      {!img.isMain && (
+                        <button
+                          type="button"
+                          onClick={() => setMainImage(idx)}
+                          className="h-6 w-6 bg-white/95 border border-line grid place-items-center hover:border-ink"
+                          title="Set as main image"
+                          aria-label="Set as main image"
+                        >
+                          <Star size={11} />
+                        </button>
+                      )}
+                      <button
+                        type="button"
+                        onClick={() => removeImage(idx)}
+                        className="h-6 w-6 bg-white/95 border border-line grid place-items-center text-sale hover:border-sale"
+                        title="Remove image"
+                        aria-label="Remove image"
+                      >
+                        <X size={12} />
+                      </button>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
 
           <div>
             <div className="flex items-center justify-between mb-2">
               <p className="text-[11px] font-semibold uppercase tracking-[0.08em]">Variants ({variants.length})</p>
               <button type="button" onClick={addVariant} className="text-[11px] font-semibold uppercase tracking-[0.06em] underline">+ Add variant</button>
             </div>
-            <div className="space-y-2 max-h-[260px] overflow-y-auto border border-line p-2">
+            <div className="space-y-2 max-h-[320px] overflow-y-auto border border-line p-2">
               {variants.map((v, idx) => (
-                <div key={v.id || idx} className="grid grid-cols-2 sm:grid-cols-[1fr_0.7fr_0.8fr_0.6fr_1.1fr_auto] gap-2 items-center text-[12px]">
+                <div key={v.id || idx} className="grid grid-cols-2 sm:grid-cols-[auto_1fr_0.65fr_0.75fr_0.55fr_1fr_auto] gap-2 items-center text-[12px] border-b border-line/60 last:border-b-0 pb-2 last:pb-0">
+                  <div className="flex items-center gap-1.5">
+                    {v.imageUrl ? (
+                      <div className="relative w-10 h-10 border border-line bg-surface overflow-hidden shrink-0">
+                        <img src={v.imageUrl} alt={`${v.color || "Variant"} image`} className="w-full h-full object-cover" />
+                        <button
+                          type="button"
+                          onClick={() => updateVariant(idx, { imageUrl: null })}
+                          className="absolute top-0 right-0 h-4 w-4 bg-white/95 text-sale grid place-items-center"
+                          title="Clear variant image"
+                          aria-label="Clear variant image"
+                        >
+                          <X size={10} />
+                        </button>
+                      </div>
+                    ) : null}
+                    <label
+                      className={`h-10 px-2 border border-dashed border-line bg-surface/50 text-[10px] font-semibold uppercase tracking-[0.04em] inline-flex items-center gap-1 cursor-pointer hover:border-ink shrink-0 ${
+                        uploadingVariantIdx === idx ? "opacity-60 pointer-events-none" : ""
+                      }`}
+                      title="Upload image for this variant (Cloudinary)"
+                    >
+                      <Upload size={12} />
+                      <span>{uploadingVariantIdx === idx ? "..." : v.imageUrl ? "Swap" : "Img"}</span>
+                      <input
+                        type="file"
+                        accept="image/jpeg,image/png,image/webp"
+                        className="sr-only"
+                        onChange={(e) => {
+                          handleVariantFile(idx, e.target.files?.[0]);
+                          e.target.value = "";
+                        }}
+                      />
+                    </label>
+                  </div>
                   <input placeholder="Color" value={v.color} onChange={(e) => updateVariant(idx, { color: e.target.value })} className="h-9 border border-line px-2" />
                   <input placeholder="Size" value={v.size} onChange={(e) => updateVariant(idx, { size: e.target.value })} className="h-9 border border-line px-2" />
                   <input placeholder="Price override" type="number" min={0} value={v.price ?? ""} onChange={(e) => updateVariant(idx, { price: e.target.value === "" ? null : Number(e.target.value) })} className="h-9 border border-line px-2" />
@@ -534,13 +695,16 @@ function ProductModal({
                 </div>
               ))}
             </div>
+            <p className="mt-1.5 text-[11px] text-muted">Each variant can have its own photo uploaded to Cloudinary; if omitted, the main product image is used.</p>
           </div>
 
           {error && <p role="alert" className="text-[13px] text-sale">{error}</p>}
 
           <div className="flex justify-end gap-2 pt-2 border-t border-line">
             <button type="button" onClick={onClose} className="btn-secondary">Cancel</button>
-            <button type="submit" disabled={saving} className="btn-primary disabled:opacity-60">{saving ? "Saving..." : isNew ? "Create product" : "Save changes"}</button>
+            <button type="submit" disabled={saving || uploadingImages || uploadingVariantIdx !== null} className="btn-primary disabled:opacity-60">
+              {saving ? "Saving..." : uploadingImages || uploadingVariantIdx !== null ? "Uploading..." : isNew ? "Create product" : "Save changes"}
+            </button>
           </div>
         </form>
       </div>
