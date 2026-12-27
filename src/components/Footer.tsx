@@ -40,7 +40,7 @@ export function Footer() {
       <div className="border-t border-line">
         <div className="container-page py-6 flex flex-col md:flex-row gap-4 md:items-center justify-between text-[12px] text-muted">
           <p> {new Date().getFullYear()} Soledrop. All rights reserved.</p>
-          <p>Care: <a className="underline hover:text-ink" href="tel:+923170002289">+92 317 0002289</a>  <a className="underline hover:text-ink" href="mailto:Soledrop.site@gmail.com">Soledrop.site@gmail.com</a>  Karachi, Pakistan</p>
+          <p>Care: <a className="underline hover:text-ink" href="tel:+923170002289">+92 317 0002289</a>  <a className="underline hover:text-ink" href="mailto:Soledrop.site@gmail.com">Soledrop.site@gmail.com</a> DHA  Karachi, Pakistan</p>
         </div>
       </div>
     </footer>

@@ -63,7 +63,7 @@ export default function ContactPage() {
                 <MapPin size={16} className="mt-0.5 text-muted shrink-0" strokeWidth={1.75} />
                 <div>
                   <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-muted">Location</p>
-                  <p className="font-medium">Karachi, Pakistan</p>
+                  <p className="font-medium">DHA Karachi, Pakistan</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
