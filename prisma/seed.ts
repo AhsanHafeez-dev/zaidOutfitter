@@ -20,7 +20,7 @@ async function main() {
 
   await prisma.settings.upsert({
     where: { id: "default" },
-    create: { id: "default", nayapayNumber: "0317-0002289", accountTitle: "Apex Shoes", codSurcharge: 300, homeCity: "Karachi" },
+    create: { id: "default", nayapayNumber: "0317-0002289", accountTitle: "Soledrop", codSurcharge: 300, homeCity: "Karachi" },
     update: {},
   });
 

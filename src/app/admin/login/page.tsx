@@ -19,7 +19,7 @@ export default function AdminLoginPage() {
   }
   return (
     <main className="container-page py-12 max-w-[520px]">
-      <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">Apex Shoes</p>
+      <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">Soledrop</p>
       <h1 className="heading-hero mt-2">Admin login</h1>
       <form onSubmit={submit} className="mt-8 space-y-4 border border-line p-5">
         <div>

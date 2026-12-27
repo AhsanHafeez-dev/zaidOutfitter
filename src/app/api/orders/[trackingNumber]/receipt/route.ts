@@ -17,7 +17,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ trac
 
   return NextResponse.json({
     receipt: {
-      storeName: "Apex Shoes",
+      storeName: "Soledrop",
       trackingNumber: order.trackingNumber,
       createdAt: order.createdAt,
       customer: { name: order.customerName, phone: order.phone, email: order.email, city: order.city, address: order.address, street: order.street, landmark: order.landmark },

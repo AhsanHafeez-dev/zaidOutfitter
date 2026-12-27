@@ -10,7 +10,7 @@ export interface StoreSettings {
 
 const DEFAULTS: StoreSettings = {
   nayapayNumber: "0317-0002289",
-  accountTitle: "Apex Shoes",
+  accountTitle: "Soledrop",
   codSurcharge: 300,
   homeCity: "Karachi",
 };

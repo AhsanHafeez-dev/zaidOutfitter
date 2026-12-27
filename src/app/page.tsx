@@ -5,7 +5,7 @@ import { getStorefrontHome } from "@/lib/store";
 import { formatMoney } from "@/lib/format";
 
 export const metadata: Metadata = {
-  title: "Apex Shoes | Footwear in Pakistan",
+  title: "Soledrop | Footwear in Pakistan",
   description: "Shop sneakers, formal shoes, sandals and more. Prices in PKR. Delivery across Pakistan.",
 };
 

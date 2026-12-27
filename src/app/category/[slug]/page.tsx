@@ -7,7 +7,7 @@ import { formatMoney } from "@/lib/format";
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const cat = await getCategoryBySlug(slug);
-  return { title: cat ? `${cat.name} | Apex Shoes` : "Category | Apex Shoes", description: cat?.description || `Shop ${cat?.name || "shoes"} at Apex Shoes.` };
+  return { title: cat ? `${cat.name} | Soledrop` : "Category | Soledrop", description: cat?.description || `Shop ${cat?.name || "shoes"} at Soledrop.` };
 }
 
 export default async function CategoryPage({ params, searchParams }: { params: Promise<{ slug: string }>; searchParams: Promise<Record<string, string | string[] | undefined>> }) {

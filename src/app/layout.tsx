@@ -5,14 +5,15 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SearchOverlay } from "@/components/SearchOverlay";
 import { CartDrawer } from "@/components/CartDrawer";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Apex Shoes | Footwear in Pakistan", template: "%s | Apex Shoes" },
-  description: "Apex Shoes  sneakers, formal shoes, sandals and more. Prices in PKR. Delivery across Pakistan.",
-  openGraph: { title: "Apex Shoes", description: "Footwear for everyday movement. Prices in PKR.", type: "website", siteName: "Apex Shoes", images: ["/images/brand/pic.jpeg"] },
+  title: { default: "Soledrop | Footwear in Pakistan", template: "%s | Soledrop" },
+  description: "Soledrop — sneakers, formal shoes, sandals and more. Prices in PKR. Delivery across Pakistan.",
+  openGraph: { title: "Soledrop", description: "Footwear for everyday movement. Prices in PKR.", type: "website", siteName: "Soledrop", images: ["/images/brand/pic.jpeg"] },
   robots: { index: true, follow: true },
 };
 
@@ -37,6 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <SearchOverlay />
         <CartDrawer />
+        <WhatsAppButton />
       </body>
     </html>
   );

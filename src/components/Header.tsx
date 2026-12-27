@@ -19,6 +19,7 @@ export function Header() {
     ["Shop All", "/products"],
     ["Search", "/search"],
     ["Track Order", "/track"],
+    ["Contact Us", "/contact"],
   ];
 
   return (
@@ -28,8 +29,8 @@ export function Header() {
           <button type="button" className="lg:hidden h-11 w-11 -ml-2 grid place-items-center" aria-label="Open menu" onClick={() => setOpen((v) => !v)}>
             {open ? <X size={20} strokeWidth={1.5} /> : <Menu size={20} strokeWidth={1.5} />}
           </button>
-          <Link href="/" aria-label="Apex Shoes home" className="flex items-center">
-            <img src="/images/brand/pic.jpeg" alt="Apex Shoes logo" className="h-9 md:h-10 w-auto block" />
+          <Link href="/" aria-label="Soledrop home" className="flex items-center">
+            <img src="/images/brand/pic.jpeg" alt="Soledrop logo" className="h-9 md:h-10 w-auto block" />
           </Link>
         </div>
         <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-8 ml-8 mr-auto">

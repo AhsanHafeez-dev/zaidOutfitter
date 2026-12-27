@@ -51,7 +51,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
         </div>
         <button type="submit" disabled={loading} className="btn-primary w-full">{loading ? "Please wait..." : mode === "login" ? "Log in" : "Create account"}</button>
         <p className="text-[12px] text-muted text-center">
-          {mode === "login" ? <>New to Apex? <Link href="/signup" className="text-link text-ink">Sign up</Link></> : <>Already have an account? <Link href="/login" className="text-link text-ink">Log in</Link></>}
+          {mode === "login" ? <>New to Soledrop? <Link href="/signup" className="text-link text-ink">Sign up</Link></> : <>Already have an account? <Link href="/login" className="text-link text-ink">Log in</Link></>}
         </p>
       </form>
     </div>

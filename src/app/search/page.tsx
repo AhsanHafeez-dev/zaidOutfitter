@@ -3,7 +3,7 @@ import Link from "next/link";
 import { getPublishedProducts } from "@/lib/store";
 import { formatMoney } from "@/lib/format";
 
-export const metadata: Metadata = { title: "Search | Apex Shoes" };
+export const metadata: Metadata = { title: "Search | Soledrop" };
 export const dynamic = "force-dynamic";
 
 export default async function SearchPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {

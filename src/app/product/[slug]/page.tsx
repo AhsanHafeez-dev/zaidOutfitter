@@ -10,7 +10,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const product = await getPublishedProductBySlug(slug);
   if (!product) return { title: "Product not found" };
   return {
-    title: `${product.name} | Apex Shoes`,
+    title: `${product.name} | Soledrop`,
     description: product.description.replace(/<[^>]+>/g, " ").slice(0, 160),
     openGraph: { title: product.name, images: [product.mainImage], type: "website" },
   };

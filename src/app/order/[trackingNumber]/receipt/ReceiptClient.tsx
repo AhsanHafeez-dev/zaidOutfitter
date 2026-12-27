@@ -50,7 +50,7 @@ export default function ReceiptClient() {
     <main className="container-page py-8 max-w-[900px]">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">Apex Shoes</p>
+          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">Soledrop</p>
           <h1 className="heading-hero mt-2">Order receipt</h1>
         </div>
         {receipt && (

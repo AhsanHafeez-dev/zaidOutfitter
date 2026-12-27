@@ -230,7 +230,7 @@ export default function CheckoutClient({ settings }: { settings: { nayapayNumber
             </div>
             <div className="mt-4">
               <label className="text-[11px] font-semibold uppercase tracking-[0.08em] block mb-2" htmlFor="coupon">Coupon code</label>
-              <input id="coupon" value={form.couponCode} onChange={(e) => set("couponCode", e.target.value.toUpperCase())} className="w-full h-11 border border-line px-3 text-[13px]" placeholder="APEX-XXXXXX" />
+              <input id="coupon" value={form.couponCode} onChange={(e) => set("couponCode", e.target.value.toUpperCase())} className="w-full h-11 border border-line px-3 text-[13px]" placeholder="SOLEDROP-XXXXXX" />
               {quote?.couponError && form.couponCode ? <p className="mt-1 text-[12px] text-sale">{quote.couponError}</p> : null}
             </div>
             <div className="mt-4 space-y-2 text-[13px]">

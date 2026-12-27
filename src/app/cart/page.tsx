@@ -101,7 +101,7 @@ export default function CartPage() {
             <div className="mt-5">
               <label htmlFor="coupon" className="text-[11px] font-semibold uppercase tracking-[0.08em] block mb-2">Coupon code</label>
               <div className="flex gap-2">
-                <input id="coupon" value={coupon} onChange={(e) => setCoupon(e.target.value.toUpperCase())} placeholder="APEX-XXXXXX" className="flex-1 h-11 border border-line px-3 text-[13px]" />
+                <input id="coupon" value={coupon} onChange={(e) => setCoupon(e.target.value.toUpperCase())} placeholder="SOLEDROP-XXXXXX" className="flex-1 h-11 border border-line px-3 text-[13px]" />
                 <button type="button" className="h-11 px-4 border border-ink text-[12px] font-semibold uppercase tracking-[0.06em]" onClick={() => setAppliedCoupon(coupon.trim().toUpperCase())}>Apply</button>
               </div>
               {appliedCoupon && !quote?.couponError && quote?.couponDiscount ? <p className="mt-2 text-[12px] text-green-700">Coupon {appliedCoupon} applied.</p> : null}

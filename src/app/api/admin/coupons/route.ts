@@ -6,7 +6,7 @@ import { handleApiError, apiError } from "@/lib/api";
 import { couponSchema } from "@/lib/validation";
 
 function generateCode() {
-  return `APEX-${randomBytes(3).toString("hex").toUpperCase()}`;
+  return `SOLEDROP-${randomBytes(3).toString("hex").toUpperCase()}`;
 }
 
 export async function GET() {

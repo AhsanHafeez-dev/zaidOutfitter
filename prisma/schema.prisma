@@ -241,7 +241,7 @@ model OrderStatusHistory {
 model Settings {
   id            String @id @default("default")
   nayapayNumber String @default("0317-0002289")
-  accountTitle  String @default("Apex Shoes")
+  accountTitle  String @default("Soledrop")
   codSurcharge  Int    @default(300)
   homeCity      String @default("Karachi")
 
