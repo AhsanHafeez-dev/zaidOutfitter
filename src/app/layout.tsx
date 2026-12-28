@@ -14,6 +14,11 @@ export const metadata: Metadata = {
   title: { default: "Soledrop | Footwear in Pakistan", template: "%s | Soledrop" },
   description: "Soledrop — sneakers, formal shoes, sandals and more. Prices in PKR. Delivery across Pakistan.",
   openGraph: { title: "Soledrop", description: "Footwear for everyday movement. Prices in PKR.", type: "website", siteName: "Soledrop", images: ["/images/brand/pic.jpeg"] },
+  icons: {
+    icon: "/images/brand/pic.jpeg",
+    shortcut: "/images/brand/pic.jpeg",
+    apple: "/images/brand/pic.jpeg",
+  },
   robots: { index: true, follow: true },
 };
 

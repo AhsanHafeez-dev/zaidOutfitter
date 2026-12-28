@@ -30,7 +30,7 @@ export function Header() {
             {open ? <X size={20} strokeWidth={1.5} /> : <Menu size={20} strokeWidth={1.5} />}
           </button>
           <Link href="/" aria-label="Soledrop home" className="flex items-center">
-            <img src="/images/brand/pic.jpeg" alt="Soledrop logo" className="h-9 md:h-10 w-auto block" />
+            <img src="/images/brand/pic.jpeg" alt="Soledrop logo" className="h-12 md:h-14 w-auto block" />
           </Link>
         </div>
         <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-8 ml-8 mr-auto">
