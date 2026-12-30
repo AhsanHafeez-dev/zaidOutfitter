@@ -47,12 +47,12 @@
   --z-toast: 300;
   --container: 1600px;
   --gutter: 12px;
-  --header-height: 56px;
+  --header-height: 64px;
 }
 @media (min-width: 990px) {
   :root {
     --gutter: 32px;
-    --header-height: 64px;
+    --header-height: 80px;
   }
 }
 

@@ -129,7 +129,7 @@ export default async function ProductsPage({
 
       <div className="flex flex-wrap gap-2 mb-6">
         <Link
-          href={makeHref({ category: "", page: 1 })}
+          href="/products"
           className={`min-h-9 px-3 inline-flex items-center border text-[11px] font-semibold uppercase tracking-[0.06em] ${!category ? "bg-ink text-white border-ink" : "border-line hover:border-ink"}`}
         >
           All

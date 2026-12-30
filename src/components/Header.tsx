@@ -16,6 +16,7 @@ export function Header() {
   useEffect(() => { setOpen(false); }, [pathname]);
 
   const nav = [
+    ["Home", "/"],
     ["Shop All", "/products"],
     ["Search", "/search"],
     ["Track Order", "/track"],
@@ -30,7 +31,7 @@ export function Header() {
             {open ? <X size={20} strokeWidth={1.5} /> : <Menu size={20} strokeWidth={1.5} />}
           </button>
           <Link href="/" aria-label="Soledrop home" className="flex items-center">
-            <img src="/images/brand/pic.jpeg" alt="Soledrop logo" className="h-12 md:h-14 w-auto block" />
+            <img src="/images/brand/pic.jpeg" alt="Soledrop logo" className="h-10 md:h-12 w-auto block object-contain" />
           </Link>
         </div>
         <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-8 ml-8 mr-auto">
